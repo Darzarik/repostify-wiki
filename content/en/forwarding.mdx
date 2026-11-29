@@ -1,0 +1,36 @@
+---
+title: Cross-Server Forwarding
+description: Forward messages from any Discord server to your own server using the right-click context menu and multi-server picker.
+---
+
+# Cross-Server Forwarding
+
+Sometimes the best updates live on another Discord server where you cannot add bots. Repostify solves this with a personal User Install integration that lets you right-click any message on any server, or even in direct messages, and forward it straight to your own server.
+
+## How setup works
+
+First, tell Repostify where forwarded messages should land on your own server. Open `/menu` on your server, go to the **Discord Forwarding** section, and select your target channel. Repeat this step on every server you manage if you want to choose between multiple destinations.
+
+Next, install the Repostify application on your personal Discord account (User Install). Once installed, the right-click action becomes available everywhere in Discord without needing the bot to be present on the source server.
+
+## Forwarding a message
+
+Open any server or DM, right-click the message you want to save or share, hover over **Apps**, and click **Repostify Repost**.
+
+What happens next depends on how many destination servers you have configured. If Repostify finds only one server where you have a forwarding channel configured and permission to post, the message is forwarded right away with a short private confirmation. If you have two or more configured servers, Repostify opens a private dropdown menu visible only to you so you can pick the exact destination server before sending.
+
+<MediaSlot
+  name="cross-server-picker"
+  alt="Right-click Apps menu and private multi-server destination picker"
+  caption="When multiple destination servers are configured, Repostify shows a private picker before forwarding."
+/>
+
+## Permission safety and edit syncing
+
+Repostify checks your membership and channel permissions on the target server before delivering any forwarded message. You can only forward into servers where you are an authorized member with access to the destination channel, and removing the bot from a server automatically removes it from your destination list.
+
+When a message is forwarded from a channel that Repostify actively monitors, subsequent edits to the source message can also stay synchronized on the forwarded copy so announcements stay accurate.
+
+<div className="rp-note">
+  Because slash commands are limited to server installations, installing Repostify on your account for right-click forwarding will not clutter `/menu` or `/repost` on servers where the bot is not installed.
+</div>

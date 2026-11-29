@@ -1,0 +1,36 @@
+---
+title: Transfert inter-serveurs
+description: Transférez des messages depuis n'importe quel serveur Discord vers le vôtre grâce au menu contextuel du clic droit et au sélecteur multi-serveurs.
+---
+
+# Transfert inter-serveurs
+
+Les meilleures infos se trouvent parfois sur un autre serveur Discord où vous ne pouvez pas ajouter de bots. Repostify résout ce problème grâce à une installation utilisateur personnelle qui vous permet de faire un clic droit sur n'importe quel message, sur n'importe quel serveur ou même en message privé, et de le transférer directement sur votre propre serveur.
+
+## Comment préparer le transfert
+
+Commencez par indiquer à Repostify où les messages transférés doivent arriver sur votre serveur. Ouvrez `/menu` sur votre serveur, allez dans la section **Transfert Discord** et sélectionnez votre salon de destination. Répétez cette étape sur chaque serveur que vous administrez si vous souhaitez pouvoir choisir entre plusieurs destinations.
+
+Installez ensuite l'application Repostify sur votre compte Discord personnel (installation utilisateur). Une fois installée, l'action au clic droit devient disponible partout dans Discord sans que le bot ait besoin d'être présent sur le serveur source.
+
+## Transférer un message
+
+Ouvrez n'importe quel serveur ou message privé, faites un clic droit sur le message que vous souhaitez enregistrer ou partager, survolez **Apps**, puis cliquez sur **Repostify Repost**.
+
+La suite dépend du nombre de serveurs de destination que vous avez configurés. Si Repostify ne détecte qu'un seul serveur sur lequel vous disposez d'un salon de transfert configuré et du droit d'y publier, le message est transféré aussitôt avec une courte confirmation privée. Si vous avez configuré deux serveurs ou plus, Repostify ouvre un menu déroulant privé visible uniquement par vous afin que vous puissiez choisir exactement le serveur cible avant l'envoi.
+
+<MediaSlot
+  name="cross-server-picker"
+  alt="Menu contextuel Apps au clic droit et sélecteur privé multi-serveurs"
+  caption="Lorsque plusieurs serveurs de destination sont configurés, Repostify affiche un sélecteur privé avant le transfert."
+/>
+
+## Contrôle des autorisations et synchronisation des modifications
+
+Repostify vérifie votre présence sur le serveur cible ainsi que vos autorisations sur le salon avant de livrer tout message transféré. Vous ne pouvez transférer que vers des serveurs dont vous êtes membre autorisé avec accès au salon de destination, et retirer le bot d'un serveur le supprime automatiquement de votre liste de destinations.
+
+Lorsqu'un message est transféré depuis un salon activement suivi par Repostify, les modifications ultérieures du message d'origine peuvent aussi être répercutées sur la copie transférée afin que vos annonces restent à jour.
+
+<div className="rp-note">
+  Comme les commandes slash sont réservées aux installations sur serveur, installer Repostify sur votre compte pour le transfert au clic droit n'ajoutera ni `/menu` ni `/repost` sur les serveurs où le bot n'est pas installé.
+</div>

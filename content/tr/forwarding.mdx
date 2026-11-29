@@ -1,0 +1,36 @@
+---
+title: Sunucular Arası İletme
+description: Sağ tık bağlam menüsü ve çoklu sunucu seçicisi ile herhangi bir Discord sunucusundan kendi sunucunuza mesaj iletin.
+---
+
+# Sunucular Arası İletme
+
+Bazen en iyi güncellemeler bot ekleyemediğiniz başka bir Discord sunucusunda yer alır. Repostify bu sorunu kişisel Kullanıcı Kurulumu entegrasyonu ile çözer; böylece herhangi bir sunucudaki veya doğrudan mesajlardaki herhangi bir mesaja sağ tıklayıp doğrudan kendi sunucunuza iletebilirsiniz.
+
+## Kurulum nasıl yapılır
+
+İlk olarak Repostify botuna iletilen mesajların kendi sunucunuzda nereye gideceğini belirtin. Sunucunuzda `/menu` komutunu açın, **Discord İletme** bölümüne gidin ve hedef kanalınızı seçin. Birden fazla hedef arasında seçim yapmak istiyorsanız bu adımı yönettiğiniz her sunucuda tekrarlayın.
+
+Ardından Repostify uygulamasını kişisel Discord hesabınıza kurun (Kullanıcı Kurulumu). Kurulum tamamlandığında, kaynak sunucuda botun bulunmasına gerek kalmadan sağ tık eylemi Discord genelinde kullanılabilir hale gelir.
+
+## Mesaj iletme
+
+Herhangi bir sunucuyu veya özel mesajı açın, kaydetmek ya da paylaşmak istediğiniz mesaja sağ tıklayın, **Uygulamalar** üzerine gelin ve **Repostify Repost** seçeneğine tıklayın.
+
+Bundan sonra ne olacağı kaç adet hedef sunucu yapılandırdığınıza bağlıdır. Repostify, iletme kanalı ayarlanmış ve paylaşım izninizin bulunduğu yalnızca tek bir sunucu bulursa mesaj kısa bir özel onay ile hemen iletilir. İki veya daha fazla yapılandırılmış sunucunuz varsa Repostify yalnızca sizin görebileceğiniz özel bir açılır menü açar, böylece göndermeden önce tam hedef sunucuyu seçebilirsiniz.
+
+<MediaSlot
+  name="cross-server-picker"
+  alt="Sağ tık Uygulamalar menüsü ve gizli çoklu sunucu hedef seçicisi"
+  caption="Birden fazla hedef sunucu yapılandırıldığında Repostify iletmeden önce gizli bir seçici gösterir."
+/>
+
+## İzin güvenliği ve düzenleme senkronizasyonu
+
+Repostify, iletilen bir mesajı teslim etmeden önce hedef sunucudaki üyeliğinizi ve kanal izinlerinizi kontrol eder. Yalnızca yetkili üyesi olduğunuz ve hedef kanala erişiminizin bulunduğu sunuculara mesaj iletebilirsiniz; botu bir sunucudan kaldırdığınızda o sunucu hedef listenizden otomatik olarak çıkarılır.
+
+Repostify tarafından aktif olarak izlenen bir kanaldan mesaj iletildiğinde, kaynak mesajda sonradan yapılan düzenlemeler de iletilen kopyaya senkronize edilebilir, böylece duyurularınız güncel kalır.
+
+<div className="rp-note">
+  Eğik çizgi komutları sunucu kurulumlarıyla sınırlı olduğu için sağ tık iletme amacıyla Repostify uygulamasını hesabınıza kurmanız, botun yüklü olmadığı sunucularda `/menu` veya `/repost` komutlarıyla kalabalık yaratmaz.
+</div>

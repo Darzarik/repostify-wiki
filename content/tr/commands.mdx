@@ -1,0 +1,45 @@
+---
+title: Komutlar
+description: /menu, /repost, /help komutları ve eğik çizgi komutlarının sunucular arasındaki davranışı için eksiksiz rehber.
+---
+
+# Komutlar
+
+Repostify, yöneticilerin ve üyelerin onlarca alt komutu ezberlemek zorunda kalmaması için komut listesini bilerek kısa tutar. Sürekli akışlarla ilgili her şey `/menu` içinde yer alırken, tek seferlik paylaşımlar `/repost` ile yapılır.
+
+Eğik çizgi komutları yalnızca sunucu kurulumları için kaydedilir. Sunucular arası iletme amacıyla Repostify uygulamasını kişisel Discord hesabınıza kurarsanız, botun yüklü olmadığı sunucularda `/menu`, `/repost` ve `/help` görünmez.
+
+## `/menu`
+
+`/menu` komutunu çalıştırmak, yalnızca sizin görebileceğiniz geçici bir mesaj olarak tam sunucu kontrol panelini açar. Paneli açmak için **Manage Server** iznine sahip olmanız gerekir.
+
+Kontrol paneli içinde aktif aboneliklere göz atabilir (varsayılan olarak sunucu başına en fazla 5 adet), ayarlarını kaybetmeden tek tek akışları duraklatabilir veya devam ettirebilir, hedef kanalı ya da etiketlenecek rolü değiştirebilir, gönderi biçimini özelleştirebilir, reklam engelleyici ve anahtar kelime filtrelerini düzenleyebilir, Discord iletme hedeflerini yapılandırabilir ve sunucu dilini 11 farklı dil arasında değiştirebilirsiniz.
+
+## `/repost`
+
+Kalıcı bir abonelik oluşturmadan tek bir gönderiyi anında paylaşmak istediğinizde `/repost` komutunu kullanın. Desteklenen 14 platformdan herhangi birinin bağlantısını veya botun okuyabildiği bir kanaldaki doğrudan Discord mesaj bağlantısını yapıştırın.
+
+| Seçenek | Zorunlu | Ne işe yarar |
+| --- | --- | --- |
+| `url` | Evet | Bir gönderi, video, kanal, sürüm veya Discord mesajı bağlantısı |
+| `channel` | Hayır | Hedef kanal veya alt başlık (belirtilmezse mevcut kanal kullanılır) |
+| `mode` | Hayır | Çıktı biçimi (`card`, `noframe` veya VIP webhook modları `webhook_card` ve `webhook_noframe`) |
+| `color` | Hayır | Kart kenarlığı için `#5865F2` gibi HEX rengi ya da platform rengine uyması için `auto` |
+| `author` | Hayır | Yazar başlığını açıp kapatır (`true` veya `false`) |
+| `timestamp` | Hayır | Orijinal yayınlanma zaman damgasını açıp kapatır (`true` veya `false`) |
+| `link_button` | Hayır | Orijinal gönderiye dönen bağlantı düğmesini açıp kapatır (`true` veya `false`) |
+| `mention_role` | Hayır | Gönderiyle birlikte belirli bir rolü etiketler (`@everyone` hiçbir zaman kullanılamaz) |
+
+<MediaSlot
+  name="repost-command"
+  alt="Discord içinde biçimlendirilmiş kart gönderen /repost komutu örneği"
+  caption="/repost çalıştırıldığında gönderi biçimlendirilir ve doğrudan seçilen kanala iletilir."
+/>
+
+### `/repost` için pratik kullanımlar
+
+Bir duyuruyu düzenli bir kart ve rol bildirimiyle başka bir kanala aktarmak istiyorsanız `url`, `channel` ve `mention_role` seçeneklerini belirtin. Fotoğraf galerisini veya video klibi etrafında gömülü kutu olmadan paylaşmak istiyorsanız `mode` değerini `noframe`, `link_button` değerini ise `false` olarak ayarlayın. `color` seçeneğini boş bıraktığınızda veya `auto` olarak belirlediğinizde Repostify kaynak platformun kendi vurgu rengini otomatik olarak seçer.
+
+## `/help`
+
+Mevcut bot sürümünü, kullanılabilir komutların kısa bir özetini ve başlangıç için pratik ipuçlarını gösterir. Bir kanalda uygulama komutlarını kullanma iznine sahip her üye `/help` komutunu çalıştırabilir.

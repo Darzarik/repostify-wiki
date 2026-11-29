@@ -1,0 +1,48 @@
+---
+title: Wygląd i filtry
+description: Dostosuj układy karty i bez ramki, kolory marki, webhooki VIP, wykrywanie reklam oraz filtry słów kluczowych.
+---
+
+# Wygląd i filtry
+
+Każda społeczność ma własny styl. Serwer informacyjny zwykle woli uporządkowane karty embed z datą publikacji i przyciskiem źródła, podczas gdy kanał z grafikami lub mediami wygląda znacznie czyściej bez ramek wokół zdjęć. Repostify pozwala ustawić domyślny styl dla całego serwera i nadpisać go dla wybranej subskrypcji lub pojedynczego wywołania `/repost`.
+
+## Tryby wyświetlania
+
+Repostify oferuje dwa standardowe style publikacji dostępne na wszystkich serwerach oraz dwa style webhooków dla serwerów z dostępem VIP.
+
+W **trybie karty** (`card`) każdy wpis pojawia się jako uporządkowany embed Discord z kolorowym lewym paskiem, nagłówkiem autora, sformatowanym tytułem i treścią, załącznikami graficznymi lub galerią, oryginalną datą publikacji oraz opcjonalnym przyciskiem prowadzącym do źródła.
+
+W **trybie bez ramki** (`noframe`) Repostify wysyła czysty tekst i multimedia bezpośrednio na czat bez ramki embed. Linki są sformatowane tak, aby Discord nie generował pod spodem podwójnych podglądów.
+
+<MediaSlot
+  name="card-vs-noframe"
+  alt="Porównanie trybu karty i trybu bez ramki obok siebie"
+  caption="Porównaj tryb karty z paskiem akcentowym i przyciskiem źródła z czystym układem bez ramki."
+/>
+
+Serwery z dostępem VIP mogą dodatkowo włączyć **Kartę przez webhook** (`webhook_card`) oraz **Bez ramki przez webhook** (`webhook_noframe`). W trybach webhooka Repostify tworzy zarządzany webhook na kanale docelowym i publikuje wpisy pod nazwą oraz awatarem kanału źródłowego, dzięki czemu każda subskrypcja wygląda jak natywny profil twórcy.
+
+## Kolory i widoczne elementy
+
+W układzie karty możesz wpisać dowolny 6-znakowy kolor HEX (na przykład `#5865F2` pasujący do niebieskiego koloru Repostify) albo zostawić `auto`, aby każda platforma korzystała z własnego rozpoznawalnego koloru akcentowego. Dla każdej subskrypcji możesz niezależnie włączać lub wyłączać wiersz autora, znacznik czasu publikacji oraz przycisk linku do oryginału.
+
+## Filtry treści
+
+Publiczne kanały często łączą przydatne aktualności z wpisami sponsorowanymi, retweetami albo luźnymi rozmowami. W panelu wybranej subskrypcji w `/menu` otwórz ustawienia filtrów, aby zdecydować, jakie wpisy mają trafiać na kanał.
+
+<MediaSlot
+  name="filters-panel"
+  alt="Panel filtrów subskrypcji dla antyreklamy, repostów, trybu tylko media i słów kluczowych"
+  caption="Łącz filtry antyreklamowe, pomijanie repostów, tryb tylko z mediami oraz listy słów kluczowych dla każdej subskrypcji."
+/>
+
+- **Filtr antyreklamowy** wykrywa typowe oznaczenia sponsorowane, tagi promocyjne oraz wzorce linków afiliacyjnych i automatycznie pomija pasujące wpisy.
+- **Pomijaj reposty** ignoruje retweety, przekazywane wiadomości i udostępnione reposty, dzięki czemu na Twój kanał trafiają wyłącznie oryginalne publikacje ze źródła.
+- **Tylko media** odrzuca wpisy czysto tekstowe i przepuszcza wyłącznie posty zawierające obrazy, filmy lub załączniki multimedialne.
+- **Dozwolone słowa kluczowe** wymagają, aby wpis zawierał co najmniej jedno ze wskazanych słów. Przydaje się to, gdy z aktywnego kanału chcesz pobierać na przykład tylko listy zmian albo zapowiedzi wydań.
+- **Blokowane słowa kluczowe** pomijają każdy wpis zawierający słowa lub frazy, które chcesz wyciszyć.
+
+## Bezpieczne wzmianki ról
+
+Do dowolnej subskrypcji lub komendy `/repost` możesz przypisać wzmiankę roli, aby zainteresowani członkowie otrzymywali powiadomienia o nowych wpisach. Aby zapobiec przypadkowemu spamowi na całym serwerze, Repostify blokuje wzmianki `@everyone` i poprawnie respektuje uprawnienia ról.

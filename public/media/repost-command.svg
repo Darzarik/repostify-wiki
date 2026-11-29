@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" width="920" height="430" role="img" aria-label="Using /repost command in Discord">
+  <rect width="920" height="430" rx="14" fill="#313338"/>
+  <rect x="28" y="24" width="864" height="50" rx="10" fill="#383A40" stroke="#5865F2" stroke-width="1.5"/>
+  <text x="48" y="54" fill="#FFFFFF" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="700">/repost</text>
+  <rect x="116" y="35" width="230" height="28" rx="6" fill="#2B2D31"/>
+  <text x="128" y="53" fill="#949BA4" font-family="Segoe UI, Inter, sans-serif" font-size="12">url</text>
+  <text x="150" y="53" fill="#EEF1F8" font-family="Segoe UI, Inter, sans-serif" font-size="12">https://t.me/channel/412</text>
+  <rect x="356" y="35" width="146" height="28" rx="6" fill="#2B2D31"/>
+  <text x="368" y="53" fill="#949BA4" font-family="Segoe UI, Inter, sans-serif" font-size="12">channel</text>
+  <text x="420" y="53" fill="#828DF8" font-family="Segoe UI, Inter, sans-serif" font-size="12">#news-feed</text>
+  <rect x="512" y="35" width="108" height="28" rx="6" fill="#2B2D31"/>
+  <text x="524" y="53" fill="#949BA4" font-family="Segoe UI, Inter, sans-serif" font-size="12">mode</text>
+  <text x="564" y="53" fill="#EEF1F8" font-family="Segoe UI, Inter, sans-serif" font-size="12">card</text>
+  <rect x="630" y="35" width="124" height="28" rx="6" fill="#2B2D31"/>
+  <text x="642" y="53" fill="#949BA4" font-family="Segoe UI, Inter, sans-serif" font-size="12">color</text>
+  <text x="680" y="53" fill="#828DF8" font-family="Segoe UI, Inter, sans-serif" font-size="12">#5865F2</text>
+
+  <circle cx="52" cy="122" r="20" fill="#5865F2"/>
+  <g transform="translate(38 108) scale(0.11)">
+    <path fill="#FFFFFF" fill-rule="evenodd" d="M 56 32 H 142 A 58 58 0 0 1 142 148 H 84 V 216 A 8 8 0 0 1 76 224 H 56 A 8 8 0 0 1 48 216 V 40 A 8 8 0 0 1 56 32 Z M 84 68 V 112 H 142 A 22 22 0 0 0 142 68 Z"/>
+    <path fill="#FFFFFF" d="M 100 164 H 144 A 8 8 0 0 1 149.7 166.3 L 204.3 221 A 4 4 0 0 1 201.5 224 H 164 A 8 8 0 0 1 158.3 221.7 L 100 164 Z"/>
+  </g>
+  <text x="84" y="120" fill="#FFFFFF" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="700">Repostify</text>
+  <rect x="158" y="106" width="38" height="17" rx="4" fill="#5865F2"/>
+  <text x="166" y="118" fill="#FFFFFF" font-family="Segoe UI, Inter, sans-serif" font-size="10" font-weight="700">APP</text>
+
+  <rect x="84" y="136" width="520" height="224" rx="8" fill="#2B2D31"/>
+  <rect x="84" y="136" width="5" height="224" rx="2" fill="#5865F2"/>
+  <text x="108" y="164" fill="#B5BAC1" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600">Telegram Channel</text>
+  <text x="108" y="190" fill="#FFFFFF" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700">Major Patch Notes 2.4 Released</text>
+  <text x="108" y="214" fill="#DBDEE1" font-family="Segoe UI, Inter, sans-serif" font-size="13">New seasonal map, performance fixes, and balance updates are live now.</text>
+  <rect x="108" y="232" width="472" height="92" rx="8" fill="#1E2336"/>
+  <circle cx="496" cy="264" r="24" fill="#5865F2" fill-opacity="0.35"/>
+  <rect x="128" y="256" width="180" height="12" rx="6" fill="#5865F2" fill-opacity="0.7"/>
+  <rect x="128" y="280" width="260" height="10" rx="5" fill="#4E5058"/>
+  <text x="108" y="346" fill="#949BA4" font-family="Segoe UI, Inter, sans-serif" font-size="11">Telegram  •  Today at 14:22</text>
+
+  <rect x="84" y="370" width="138" height="34" rx="6" fill="#4E5058"/>
+  <text x="106" y="392" fill="#FFFFFF" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="600">Open Original</text>
+</svg>

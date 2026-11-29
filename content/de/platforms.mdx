@@ -1,0 +1,43 @@
+---
+title: Plattformen
+description: Vollständige Übersicht aller 14 von Repostify unterstützten Plattformen, akzeptierter URL-Formate und des Abrufverhaltens.
+---
+
+# Unterstützte Plattformen
+
+Repostify erkennt die Quellplattform automatisch, sobald du einen Link oder ein Handle einfügst. Für öffentliche Feeds musst du weder zusätzliche Integrationen installieren noch private API-Schlüssel hinterlegen.
+
+## Soziale Netzwerke und Messenger
+
+| Plattform | Was geliefert wird | Akzeptierte Eingabeformate |
+| --- | --- | --- |
+| **Telegram** | Kanalbeiträge, Bildunterschriften, Bilder, Galerien und Videovorschauen | Öffentlicher Kanallink, `@handle` oder direkter Beitragslink |
+| **VK** | Community-Pinnwandbeiträge, Text, Fotos und Medienanhänge | Community-Link, Profillink oder direkter Beitragslink |
+| **X (Twitter)** | Originalbeiträge, Threads, Bilder und optionale Reposts | Profillink oder direkter Beitragslink |
+| **Bluesky** | Öffentliche Beiträge, Bilder und Link-Anhänge | Profillink oder direkter Beitragslink |
+| **Reddit** | Neue Subreddit-Beiträge, Bilder und Diskussionslinks | Subreddit-Link, `r/subreddit` oder direkter Beitragslink |
+| **Instagram** | Öffentliche Profilbeiträge, Fotokarussells und Reels | Öffentlicher Profillink, Beitragslink oder Reel-Link |
+| **TikTok** | Neue öffentliche Videos und Beschreibungen | Profillink oder direkter Videolink |
+
+## Video, Streaming und Creators
+
+| Plattform | Was geliefert wird | Akzeptierte Eingabeformate |
+| --- | --- | --- |
+| **YouTube** | Neue Video-Uploads und Shorts mit Vorschaubildern | Kanal-Link mit `@handle`, Kanal-ID-Link, Videolink oder Shorts-Link |
+| **Twitch** | Live-Stream-Benachrichtigungen und neue VOD-Veröffentlichungen | Kanallink |
+| **Kick** | Live-Stream-Benachrichtigungen und neue VOD-Veröffentlichungen | Kanallink |
+| **Boosty** | Öffentliche Creator-Beiträge und Vorschauen | Link zur Creator-Seite |
+
+## Entwickler, Discord und offene Feeds
+
+| Plattform | Was geliefert wird | Akzeptierte Eingabeformate |
+| --- | --- | --- |
+| **GitHub Releases** | Neue getaggte Software-Releases und Changelog-Zusammenfassungen | Link zu einem öffentlichen Repository |
+| **Discord** | Nachrichten, Embeds, Anhänge und Bearbeitungsupdates aus autorisierten Kanälen | Kanal-ID oder direkter Discord-Nachrichtenlink |
+| **RSS / Atom** | Artikel, Podcasts, Changelogs und Blogbeiträge aus jedem Standard-Feed | Jede öffentliche RSS- oder Atom-Feed-URL |
+
+## Abrufintervalle, Duplikatschutz und Limits
+
+Repostify prüft aktive Feeds nach einem ausgewogenen Abrufplan, damit Updates zeitnah ankommen, ohne Ratenbegrenzungen von Drittanbietern auszulösen. Jedes Abonnement merkt sich bereits gesehene Beitrags-IDs, damit derselbe Eintrag niemals doppelt gepostet wird, selbst nach Neustarts oder Feed-Aktualisierungen.
+
+Um Kanäle übersichtlich zu halten und eine Flut nach plötzlichen Beitragsserien auf einer Quelle zu vermeiden, begrenzt Repostify die Anzahl der pro Abrufzyklus gesendeten Beiträge und legt eine kurze Pause zwischen Zustellungen in denselben Kanal ein. Private oder kostenpflichtige Kanäle, die Anmeldedaten erfordern, können nicht automatisch abgerufen werden.

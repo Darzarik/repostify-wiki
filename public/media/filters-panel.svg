@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" role="img" aria-label="Content filters panel in Repostify">
+  <rect width="920" height="380" rx="14" fill="#313338"/>
+  <rect x="32" y="28" width="856" height="252" rx="10" fill="#2B2D31"/>
+  <rect x="32" y="28" width="5" height="252" rx="2" fill="#5865F2"/>
+  <text x="58" y="62" fill="#FFFFFF" font-family="Segoe UI, Inter, sans-serif" font-size="17" font-weight="700">Subscription Filters</text>
+  <text x="58" y="86" fill="#B5BAC1" font-family="Segoe UI, Inter, sans-serif" font-size="13">Control which posts pass through before reaching your Discord channel.</text>
+
+  <rect x="58" y="108" width="254" height="66" rx="8" fill="#232428"/>
+  <text x="74" y="134" fill="#FFFFFF" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700">Anti-Ad Filter</text>
+  <text x="74" y="156" fill="#57F287" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600">Enabled (skips promos)</text>
+
+  <rect x="330" y="108" width="254" height="66" rx="8" fill="#232428"/>
+  <text x="346" y="134" fill="#FFFFFF" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700">Skip Reposts</text>
+  <text x="346" y="156" fill="#57F287" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600">Enabled (original posts only)</text>
+
+  <rect x="602" y="108" width="254" height="66" rx="8" fill="#232428"/>
+  <text x="618" y="134" fill="#FFFFFF" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700">Media Only</text>
+  <text x="618" y="156" fill="#949BA4" font-family="Segoe UI, Inter, sans-serif" font-size="12">Disabled (text and media)</text>
+
+  <rect x="58" y="190" width="390" height="68" rx="8" fill="#232428"/>
+  <text x="74" y="216" fill="#FFFFFF" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700">Keyword Allowlist</text>
+  <text x="74" y="238" fill="#828DF8" font-family="Segoe UI, Inter, sans-serif" font-size="12">release, patch, update</text>
+
+  <rect x="466" y="190" width="390" height="68" rx="8" fill="#232428"/>
+  <text x="482" y="216" fill="#FFFFFF" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700">Keyword Blocklist</text>
+  <text x="482" y="238" fill="#ED4245" font-family="Segoe UI, Inter, sans-serif" font-size="12">giveaway, promo, sponsored</text>
+
+  <rect x="32" y="298" width="138" height="36" rx="6" fill="#5865F2"/>
+  <text x="58" y="321" fill="#FFFFFF" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="600">Edit Filters</text>
+  <rect x="182" y="298" width="142" height="36" rx="6" fill="#4E5058"/>
+  <text x="206" y="321" fill="#FFFFFF" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="600">Send Test Post</text>
+</svg>

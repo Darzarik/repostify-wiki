@@ -1,0 +1,57 @@
+---
+title: Repostify
+description: Otomatik akışlar, anlık yeniden paylaşımlar ve sunucular arası mesaj iletme için Discord botu Repostify belgeleri.
+---
+
+<div className="rp-hero">
+  <div className="rp-badge">Discord Uygulaması</div>
+  <h1 className="rp-hero-title">Repostify <span>Belgeleri</span></h1>
+  <p className="rp-hero-desc">
+    Telegram, YouTube, VK, Twitch, X, RSS ve diğer Discord sunucularındaki güncellemeleri ayrı botlarla veya karmaşık bağlantı önizlemeleriyle uğraşmadan doğrudan kanallarınıza taşıyın.
+  </p>
+  <div className="rp-actions">
+    <a className="rp-btn-primary" href="./setup/">Hızlı Başlangıç</a>
+    <a className="rp-btn-secondary" href="./commands/">Komut Rehberi</a>
+  </div>
+</div>
+
+## Repostify nasıl çalışır
+
+Çoğu sunucu sadece bir YouTube kanalını takip etmek, Telegram haberlerini aktarmak, Twitch yayınlarını duyurmak ve başka bir Discord sunucusundan güncellemeleri kopyalamak için üç dört farklı bot çalıştırmak zorunda kalır. Repostify tüm bu akışları tek bir yerde toplar ve her şeyi Discord içindeki `/menu` üzerinden yapılandırmanızı sağlar.
+
+Bir kaynak bağladığınızda Repostify bu kaynağı düzenli aralıklarla kontrol eder, kurallarınıza göre reklamları, yeniden paylaşımları veya konu dışı gönderileri eler ve yeni güncellemeleri seçtiğiniz kanala gönderir. Uyumlu vurgu çubuğuna sahip varsayılan gömülü kart görünümünü koruyabilir, medya içeren ve bağlantı önizlemeleri gizlenmiş sade çerçevesiz düzene geçebilir ya da VIP sunucularda özel webhook profilleri kullanabilirsiniz.
+
+Repostify otomatik akışların ötesinde isteğe bağlı olarak da çalışır. Tek bir bağlantıyı düzenli bir biçimde kanala bırakmak istediğinizde `/repost` komutunu kullanabilir veya uygulamayı kişisel Discord hesabınıza kurarak herhangi bir sunucudaki herhangi bir mesaja sağ tıklayıp doğrudan kendi topluluğunuza gönderebilirsiniz.
+
+<MediaSlot
+  name="menu-panel"
+  alt="Discord içinde Repostify etkileşimli /menu kontrol paneli"
+  caption="Tüm sunucu ayarları, abonelikler ve filtreler doğrudan Discord içinde /menu üzerinden yönetilir."
+/>
+
+## Düşük gürültü ve gizlilik odaklı
+
+Repostify varsayılan olarak Discord ayrıcalıklı Gateway izinleri olmadan çalışır. Genel sunucu sohbetini okumaz, üye listelerini kaydetmez veya eski konuşmaların kopyalarını tutmaz. Eğik çizgi komutları yalnızca botun kurulu olduğu sunucularla sınırlı kalır, bu nedenle sunucular arası iletme için kişisel uygulamayı kurmanız diğer sunuculardaki komut menülerini asla kalabalıklaştırmaz.
+
+Arayüz, İngilizce (ABD ve Birleşik Krallık), Rusça, Ukraynaca, İspanyolca, Portekizce (Brezilya), Almanca, Fransızca, Türkçe, Lehçe ve Japonca dahil olmak üzere 11 dilde tam olarak yerelleştirilmiştir. Her sunucu `/menu` içinden kendi varsayılan dilini seçebilir.
+
+## Sıradaki adımlar
+
+<div className="rp-grid">
+  <a className="rp-card" href="./setup/">
+    <div className="rp-card-title"><span className="rp-card-dot" />Hızlı Başlangıç</div>
+    <p className="rp-card-text">Botu davet edin, kanal izinlerini doğrulayın, ilk akışınızı bağlayın ve bir test gönderisi çalıştırın.</p>
+  </a>
+  <a className="rp-card" href="./commands/">
+    <div className="rp-card-title"><span className="rp-card-dot" />Komutlar</div>
+    <p className="rp-card-text">/menu, örneklerle /repost seçenekleri ve /help komutlarının eksiksiz anlatımı.</p>
+  </a>
+  <a className="rp-card" href="./forwarding/">
+    <div className="rp-card-title"><span className="rp-card-dot" />Sunucular Arası İletme</div>
+    <p className="rp-card-text">Herhangi bir sunucudaki mesajlara sağ tıklayın, birden fazla hedef sunucuyu yönetin ve düzenlemeleri senkronize edin.</p>
+  </a>
+  <a className="rp-card" href="./customization/">
+    <div className="rp-card-title"><span className="rp-card-dot" />Görünüm ve Filtreler</div>
+    <p className="rp-card-text">Kart veya çerçevesiz düzenleri seçin, özel HEX renkleri belirleyin ve reklam ya da spam kelimelerini engelleyin.</p>
+  </a>
+</div>

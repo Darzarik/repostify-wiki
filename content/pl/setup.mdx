@@ -1,0 +1,46 @@
+---
+title: Szybki start
+description: Przewodnik krok po kroku dodawania Repostify na serwer Discord, ustawiania uprawnień i podłączania pierwszego źródła.
+---
+
+# Szybki start
+
+Uruchomienie Repostify zajmuje około dwóch minut. Potrzebujesz jedynie uprawnienia **Manage Server** na serwerze, na którym mają pojawiać się wpisy.
+
+## Krok 1. Zaproś bota i sprawdź uprawnienia kanału
+
+Dodaj Repostify na swój serwer i otwórz ustawienia uprawnień kanału, na którym będą publikowane posty. Jeśli kanał jest prywatny lub ograniczony do ról administracji, dodaj rolę Repostify bezpośrednio do tego kanału.
+
+Bot potrzebuje następujących uprawnień na każdym kanale docelowym.
+
+- `View Channels`, aby widzieć kanał na liście wyboru i móc na nim publikować.
+- `Send Messages` dla zwykłych kanałów tekstowych i ogłoszeniowych oraz `Send Messages in Threads`, jeśli publikujesz w wątkach lub postach na forum.
+- `Embed Links` do wyświetlania kart i formatowania linków.
+- `Attach Files` do bezpośredniego przesyłania obrazów, galerii i plików multimedialnych, gdy jest to potrzebne.
+- `Read Message History`, jeśli przekazujesz wiadomości z Discorda lub synchronizujesz ich edycje.
+
+<div className="rp-note">
+  Jeśli podczas wysyłania wpisu testowego zobaczysz błąd uprawnień, najpierw sprawdź nadpisania uprawnień na poziomie kanału. Odmowa ustawiona dla roli `@everyone` lub blokada kanału prywatnego ma pierwszeństwo przed globalnymi uprawnieniami bota na serwerze.
+</div>
+
+## Krok 2. Ustaw wartości domyślne w `/menu`
+
+Uruchom `/menu` na dowolnym kanale, na którym możesz pisać. Menu otworzy się jako prywatna wiadomość widoczna tylko dla Ciebie, więc spokojnie wszystko skonfigurujesz bez zaśmiecania publicznych kanałów.
+
+Zacznij od sekcji **Ustawienia** i wybierz preferowany język interfejsu oraz domyślny kanał. Ustawienie domyślnego kanału oszczędza czas później, ponieważ każda nowa subskrypcja i szybki repost mogą go przejąć automatycznie. W każdej chwili możesz też przypisać zupełnie inny kanał do konkretnego źródła.
+
+<MediaSlot
+  name="menu-panel"
+  alt="Otwieranie /menu w celu ustawienia języka i domyślnego kanału"
+  caption="Użyj /menu, aby ustawić język serwera, domyślny kanał oraz podłączone źródła."
+/>
+
+## Krok 3. Podłącz pierwsze źródło
+
+Kliknij **Dodaj źródło** w `/menu`, wybierz platformę i wklej link lub nazwę kanału, twórcy albo adresu RSS. Repostify od razu sprawdzi poprawność źródła i utworzy kartę subskrypcji, na której dopasujesz wygląd postów.
+
+Po dodaniu źródła kliknij **Wyślij wpis testowy** w jego panelu. Repostify pobierze najnowszy publiczny wpis z tego źródła i natychmiast opublikuje go na wybranym kanale. Pozwala to sprawdzić uprawnienia, układ, wyświetlanie mediów i wzmianki ról zanim pojawi się kolejna nowa publikacja.
+
+## Dlaczego starsze wpisy nie zalewają kanału
+
+Kiedy podłączasz nowe źródło, Repostify nie wrzuca całej historii tego kanału na Discorda. Oznacza dotychczasowe wpisy jako widziane i przekazuje wyłącznie nowe publikacje, które pojawią się po zasubskrybowaniu (z krótkim oknem nadrobienia po chwilowych restartach, żeby nic nie umknęło). Jeśli nowy wpis nie pojawi się od razu, sprawdź, czy źródło jest publiczne, czy subskrypcja nie jest wstrzymana oraz czy Twoje filtry słów kluczowych lub mediów celowo go nie pominęły.

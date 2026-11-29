@@ -1,0 +1,57 @@
+---
+title: Repostify
+description: Documentación de Repostify, un bot de Discord para feeds automáticos, reposts instantáneos y reenvío de mensajes entre servidores.
+---
+
+<div className="rp-hero">
+  <div className="rp-badge">Aplicación de Discord</div>
+  <h1 className="rp-hero-title">Repostify <span>Docs</span></h1>
+  <p className="rp-hero-desc">
+    Lleva las novedades de Telegram, YouTube, VK, Twitch, X, RSS y otros servidores de Discord directo a tus canales, sin depender de varios bots ni vistas previas desordenadas.
+  </p>
+  <div className="rp-actions">
+    <a className="rp-btn-primary" href="./setup/">Inicio rápido</a>
+    <a className="rp-btn-secondary" href="./commands/">Guía de comandos</a>
+  </div>
+</div>
+
+## Cómo funciona Repostify
+
+La mayoría de los servidores terminan usando tres o cuatro bots distintos solo para seguir un canal de YouTube, replicar noticias de Telegram, anunciar directos de Twitch y copiar avisos de otro servidor de Discord. Repostify reúne todos esos feeds en un solo lugar y te permite configurarlo todo dentro de Discord con `/menu`.
+
+Cuando conectas una fuente, Repostify la revisa de forma periódica, filtra anuncios, reposts o publicaciones fuera de tema según tus reglas y envía cada novedad al canal que elegiste. Puedes usar la tarjeta embed predeterminada con su barra de acento, cambiar a un diseño limpio sin marco con archivos multimedia y sin vistas previas duplicadas, o activar perfiles de webhook personalizados en servidores VIP.
+
+Además de los feeds automáticos, Repostify también funciona bajo demanda. Usa `/repost` cuando quieras compartir un enlace puntual con un formato cuidado, o instala la aplicación en tu cuenta de Discord para hacer clic derecho en cualquier mensaje de cualquier servidor y enviarlo directo a tu propia comunidad.
+
+<MediaSlot
+  name="menu-panel"
+  alt="Panel interactivo /menu de Repostify en Discord"
+  caption="Toda la configuración del servidor, las suscripciones y los filtros se gestionan directo en Discord mediante /menu."
+/>
+
+## Pensado para el orden y la privacidad
+
+Repostify funciona sin intents privilegiados de la Gateway de Discord de forma predeterminada. No lee el chat general del servidor, no registra listas de miembros ni guarda copias de conversaciones pasadas. Los comandos slash solo están disponibles en servidores donde el bot está instalado, así que instalar la app en tu cuenta personal para el reenvío entre servidores nunca llenará de comandos a otros servidores.
+
+La interfaz está traducida por completo a 11 idiomas, incluidos inglés (EE. UU. y Reino Unido), ruso, ucraniano, español, portugués (Brasil), alemán, francés, turco, polaco y japonés. Cada servidor puede elegir su propio idioma predeterminado dentro de `/menu`.
+
+## Por dónde seguir
+
+<div className="rp-grid">
+  <a className="rp-card" href="./setup/">
+    <div className="rp-card-title"><span className="rp-card-dot" />Inicio rápido</div>
+    <p className="rp-card-text">Invita al bot, revisa los permisos del canal, conecta tu primer feed y envía una publicación de prueba.</p>
+  </a>
+  <a className="rp-card" href="./commands/">
+    <div className="rp-card-title"><span className="rp-card-dot" />Comandos</div>
+    <p className="rp-card-text">Recorrido completo por /menu, las opciones de /repost con ejemplos y /help.</p>
+  </a>
+  <a className="rp-card" href="./forwarding/">
+    <div className="rp-card-title"><span className="rp-card-dot" />Reenvío entre servidores</div>
+    <p className="rp-card-text">Haz clic derecho en mensajes de cualquier servidor, gestiona varios destinos y sincroniza ediciones.</p>
+  </a>
+  <a className="rp-card" href="./customization/">
+    <div className="rp-card-title"><span className="rp-card-dot" />Estilo y filtros</div>
+    <p className="rp-card-text">Elige entre tarjeta o formato sin marco, define colores HEX propios y bloquea publicidad o palabras clave de spam.</p>
+  </a>
+</div>

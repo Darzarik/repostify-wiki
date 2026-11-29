@@ -1,0 +1,48 @@
+---
+title: Design & Filter
+description: Passe Karten- und rahmenlose Layouts, Markenfarben, VIP-Webhooks, Anti-Werbung-Erkennung und Schlüsselwortfilter an.
+---
+
+# Design und Filter
+
+Jede Community hat ihren eigenen Stil. Ein News-Server bevorzugt meist strukturierte Embed-Karten mit Zeitstempel und Quell-Button, während ein Medien- oder Kunstkanal ohne Rahmen um Bilder deutlich ruhiger wirkt. Mit Repostify kannst du Standardwerte für den gesamten Server festlegen und sie pro Abonnement oder pro `/repost`-Aufruf überschreiben.
+
+## Darstellungsmodi
+
+Repostify bietet zwei Standard-Darstellungsmodi für alle Server sowie zwei Webhook-Modi für Server mit VIP-Zugang.
+
+Im **Karten-Modus** (`card`) erscheint jeder Beitrag als strukturiertes Discord-Embed mit farbigem linken Seitenstreifen, Autorenzeile, formatiertem Titel und Text, Bild- oder Galerieanhängen, ursprünglichem Zeitstempel und einem optionalen Button zurück zur Quelle.
+
+Im **Rahmenlosen Modus** (`noframe`) veröffentlicht Repostify sauberen Text und Medien direkt im Chat ohne Embed-Rahmen. Links werden so verpackt, dass Discord darunter keine doppelten automatischen Vorschaukarten erzeugt.
+
+<MediaSlot
+  name="card-vs-noframe"
+  alt="Direkter Vergleich zwischen Karten-Modus und rahmenlosem Modus"
+  caption="Vergleiche den Karten-Modus mit Seitenstreifen und Quell-Button mit der aufgeräumten rahmenlosen Ausgabe."
+/>
+
+Server mit VIP-Zugang können zusätzlich **Webhook-Karte** (`webhook_card`) und **Webhook ohne Rahmen** (`webhook_noframe`) aktivieren. In den Webhook-Modi erstellt Repostify einen verwalteten Webhook im Zielkanal und veröffentlicht Beiträge mit Namen und Avatar des Quellkanals, sodass jeder Feed ganz natürlich wie vom jeweiligen Creator selbst wirkt.
+
+## Farben und sichtbare Elemente
+
+Für Kartenlayouts kannst du jede beliebige 6-stellige HEX-Farbe eingeben (etwa `#5865F2` passend zum Markenblau von Repostify) oder `auto` beibehalten, damit jede Plattform ihre eigene vertraute Akzentfarbe verwendet. Autorenzeile, Veröffentlichungszeitpunkt und Link-Button zum Original lassen sich für jedes Abonnement unabhängig voneinander ein- oder ausschalten.
+
+## Inhaltsfilter
+
+Öffentliche Kanäle mischen nützliche Updates oft mit gesponserten Beiträgen, Retweets oder Smalltalk. Öffne im Panel eines beliebigen Abonnements in `/menu` die Filtersteuerung, um genau festzulegen, was durchkommt.
+
+<MediaSlot
+  name="filters-panel"
+  alt="Filtersteuerung eines Abonnements für Anti-Werbung, Reposts, Nur Medien und Schlüsselwörter"
+  caption="Kombiniere Anti-Werbung-, Repost-, Medien- und Schlüsselwortfilter individuell pro Abonnement."
+/>
+
+- **Anti-Werbung-Filter** erkennt typische Werbekennzeichnungen, Promo-Tags und Affiliate-Link-Muster und überspringt passende Beiträge automatisch.
+- **Reposts überspringen** ignoriert Retweets, Weiterleitungen und geteilte Reposts, sodass nur Originalbeiträge der Quelle in deinem Kanal landen.
+- **Nur Medien** blendet reine Textmeldungen aus und leitet ausschließlich Beiträge mit Bildern, Videos oder Medienanhängen weiter.
+- **Erlaubte Schlüsselwörter** verlangen, dass ein Beitrag mindestens eines deiner angegebenen Wörter enthält, bevor er veröffentlicht wird. Das ist ideal, wenn du aus einem lebhaften Feed nur Patchnotes oder Releases brauchst.
+- **Blockierte Schlüsselwörter** überspringen jeden Beitrag, der Wörter oder Ausdrücke enthält, die du stummschalten möchtest.
+
+## Sichere Rollenerwähnungen
+
+Du kannst jedem Abonnement und jedem `/repost`-Befehl eine Rollenerwähnung zuweisen, damit interessierte Mitglieder bei neuen Beiträgen benachrichtigt werden. Um versehentlichen serverweiten Spam zu verhindern, blockiert Repostify `@everyone`-Erwähnungen und beachtet Rollenberechtigungen zuverlässig.

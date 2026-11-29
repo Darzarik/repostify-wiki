@@ -1,0 +1,43 @@
+---
+title: Platforms
+description: Full breakdown of all 14 platforms supported by Repostify, accepted URL formats, and polling behavior.
+---
+
+# Supported Platforms
+
+Repostify recognizes the source platform automatically when you paste a link or handle. You do not need to install separate integrations or supply private API keys for public feeds.
+
+## Social networks and messengers
+
+| Platform | What gets delivered | Accepted input formats |
+| --- | --- | --- |
+| **Telegram** | Channel posts, captions, images, galleries, and video previews | Public channel link, `@handle`, or direct post link |
+| **VK** | Community wall posts, text, photos, and media attachments | Community link, profile link, or direct wall post link |
+| **X (Twitter)** | Original posts, threads, images, and optional reposts | Profile link or direct post link |
+| **Bluesky** | Public posts, images, and link attachments | Profile link or direct post link |
+| **Reddit** | New subreddit submissions, images, and discussion links | Subreddit link, `r/subreddit`, or direct post link |
+| **Instagram** | Public profile posts, photo carousels, and Reels | Public profile link, post link, or Reel link |
+| **TikTok** | New public videos and descriptions | Profile link or direct video link |
+
+## Video, streaming, and creators
+
+| Platform | What gets delivered | Accepted input formats |
+| --- | --- | --- |
+| **YouTube** | New video uploads and Shorts with thumbnails | Channel `@handle` link, channel ID link, video link, or Shorts link |
+| **Twitch** | Go-live stream alerts and new VOD releases | Channel link |
+| **Kick** | Go-live stream alerts and new VOD releases | Channel link |
+| **Boosty** | Public creator posts and previews | Creator page link |
+
+## Developer, Discord, and open feeds
+
+| Platform | What gets delivered | Accepted input formats |
+| --- | --- | --- |
+| **GitHub Releases** | New tagged software releases and changelog summaries | Public repository link |
+| **Discord** | Messages, embeds, attachments, and edit updates from authorized channels | Channel ID or direct Discord message link |
+| **RSS / Atom** | Articles, podcasts, changelogs, and blog posts from any standard feed | Any public RSS or Atom feed URL |
+
+## Polling, deduplication, and limits
+
+Repostify checks active feeds on a balanced polling schedule so updates arrive quickly without triggering third-party rate limits. Every subscription tracks seen post identifiers to guarantee the same item is never posted twice, even across restarts or feed refreshes.
+
+To keep channels clean and avoid flooding after a sudden burst of posts on a source channel, Repostify caps how many posts are sent in a single poll cycle and applies a short cooldown between deliveries to the same channel. Private or paywalled channels that require login credentials cannot be polled automatically.

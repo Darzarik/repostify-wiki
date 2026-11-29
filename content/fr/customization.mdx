@@ -1,0 +1,48 @@
+---
+title: Style & Filtres
+description: Personnalisez les affichages carte et sans cadre, les couleurs de marque, les webhooks VIP, la détection anti-pub et les filtres de mots-clés.
+---
+
+# Style et filtres
+
+Chaque communauté a sa propre identité. Un serveur d'actualités préfère généralement des cartes embed structurées avec horodatage et bouton vers la source, tandis qu'un salon médias ou art reste bien plus lisible sans cadre autour des images. Repostify vous permet de définir des réglages par défaut pour l'ensemble du serveur et de les adapter abonnement par abonnement ou à chaque appel de `/repost`.
+
+## Modes d'affichage
+
+Repostify propose deux styles de publication standard disponibles sur tous les serveurs, ainsi que deux styles webhook pour les serveurs disposant d'un accès VIP.
+
+En **mode Carte** (`card`), chaque publication arrive sous forme d'embed Discord structuré avec une barre d'accentuation colorée à gauche, un en-tête d'auteur, un titre et un texte mis en forme, des images ou galeries jointes, l'horodatage d'origine et un bouton facultatif renvoyant vers la source.
+
+En **mode Sans cadre** (`noframe`), Repostify publie un texte propre et ses médias directement dans le salon sans encadré embed. Les liens sont encapsulés pour éviter que Discord ne génère des cartes d'aperçu automatiques en double sous votre message.
+
+<MediaSlot
+  name="card-vs-noframe"
+  alt="Comparaison côte à côte du mode Carte et du mode Sans cadre"
+  caption="Comparez le mode Carte avec sa barre d'accentuation et son bouton source au rendu épuré Sans cadre."
+/>
+
+Les serveurs disposant d'un accès VIP peuvent aussi activer **Carte Webhook** (`webhook_card`) et **Sans cadre Webhook** (`webhook_noframe`). Dans les modes webhook, Repostify crée un webhook géré dans le salon de destination et publie les messages avec le nom et l'avatar de la chaîne source afin que chaque flux s'intègre naturellement à son créateur.
+
+## Couleurs et éléments affichés
+
+Pour les affichages en carte, vous pouvez saisir n'importe quelle couleur HEX à 6 caractères (comme `#5865F2` pour reprendre le bleu de Repostify) ou conserver `auto` afin que chaque plateforme garde sa couleur d'accentuation reconnaissable. Vous pouvez activer ou désactiver indépendamment la ligne d'auteur, l'horodatage de publication et le bouton vers le lien d'origine pour chaque abonnement.
+
+## Filtres de contenu
+
+Les chaînes publiques mêlent souvent des informations utiles à des publications sponsorisées, des retweets ou du bavardage hors sujet. Dans le panneau de n'importe quel abonnement au sein de `/menu`, ouvrez les contrôles de filtrage pour décider de ce qui passe.
+
+<MediaSlot
+  name="filters-panel"
+  alt="Contrôles de filtrage d'un abonnement pour l'anti-pub, les reposts, les médias uniquement et les mots-clés"
+  caption="Combinez les filtres anti-pub, reposts, médias uniquement et mots-clés pour chaque abonnement."
+/>
+
+- **Filtre anti-pub** repère les mentions sponsorisées courantes, les tags promotionnels et les motifs de liens affiliés afin d'ignorer automatiquement les publications correspondantes.
+- **Ignorer les reposts** écarte les retweets, transferts et partages pour ne laisser arriver dans votre salon que les publications originales de la source.
+- **Médias uniquement** écarte les messages purement textuels et ne relaie que les publications contenant des images, des vidéos ou des pièces jointes multimédias.
+- **Mots-clés autorisés** impose qu'une publication contienne au moins l'un des mots définis avant d'être envoyée. C'est particulièrement utile si vous ne souhaitez recevoir que les notes de mise à jour ou les sorties d'un flux très actif.
+- **Mots-clés bloqués** ignore toute publication contenant des mots ou expressions que vous souhaitez masquer.
+
+## Mentions de rôles sécurisées
+
+Vous pouvez associer une mention de rôle à n'importe quel abonnement ou commande `/repost` afin que les membres intéressés soient avertis des nouvelles publications. Pour éviter tout spam accidentel sur l'ensemble du serveur, Repostify bloque les mentions `@everyone` et respecte proprement les autorisations de rôles.

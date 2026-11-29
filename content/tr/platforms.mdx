@@ -1,0 +1,43 @@
+---
+title: Platformlar
+description: Repostify tarafından desteklenen 14 platformun tamamı, kabul edilen bağlantı biçimleri ve tarama davranışı.
+---
+
+# Desteklenen Platformlar
+
+Bir bağlantı veya kullanıcı adı yapıştırdığınızda Repostify kaynak platformu otomatik olarak tanır. Herkese açık akışlar için ayrı entegrasyonlar kurmanıza veya özel API anahtarları sağlamanıza gerek yoktur.
+
+## Sosyal ağlar ve mesajlaşma uygulamaları
+
+| Platform | Neler iletilir | Kabul edilen giriş biçimleri |
+| --- | --- | --- |
+| **Telegram** | Kanal gönderileri, açıklamalar, görseller, galeriler ve video önizlemeleri | Herkese açık kanal bağlantısı, `@handle` veya doğrudan gönderi bağlantısı |
+| **VK** | Topluluk duvar gönderileri, metinler, fotoğraflar ve medya ekleri | Topluluk bağlantısı, profil bağlantısı veya doğrudan duvar gönderisi bağlantısı |
+| **X (Twitter)** | Özgün gönderiler, zincirler, görseller ve isteğe bağlı yeniden paylaşımlar | Profil bağlantısı veya doğrudan gönderi bağlantısı |
+| **Bluesky** | Herkese açık gönderiler, görseller ve bağlantı ekleri | Profil bağlantısı veya doğrudan gönderi bağlantısı |
+| **Reddit** | Yeni subreddit gönderileri, görseller ve tartışma bağlantıları | Subreddit bağlantısı, `r/subreddit` veya doğrudan gönderi bağlantısı |
+| **Instagram** | Herkese açık profil gönderileri, fotoğraf albümleri ve Reels videoları | Herkese açık profil bağlantısı, gönderi bağlantısı veya Reel bağlantısı |
+| **TikTok** | Yeni herkese açık videolar ve açıklamalar | Profil bağlantısı veya doğrudan video bağlantısı |
+
+## Video, yayın ve içerik üreticileri
+
+| Platform | Neler iletilir | Kabul edilen giriş biçimleri |
+| --- | --- | --- |
+| **YouTube** | Küçük resimlerle birlikte yeni video yüklemeleri ve Shorts videoları | Kanal `@handle` bağlantısı, kanal kimliği bağlantısı, video bağlantısı veya Shorts bağlantısı |
+| **Twitch** | Canlı yayın başlangıç bildirimleri ve yeni VOD kayıtları | Kanal bağlantısı |
+| **Kick** | Canlı yayın başlangıç bildirimleri ve yeni VOD kayıtları | Kanal bağlantısı |
+| **Boosty** | Herkese açık içerik üreticisi gönderileri ve önizlemeler | İçerik üreticisi sayfa bağlantısı |
+
+## Geliştirici, Discord ve açık akışlar
+
+| Platform | Neler iletilir | Kabul edilen giriş biçimleri |
+| --- | --- | --- |
+| **GitHub Releases** | Yeni etiketlenmiş yazılım sürümleri ve değişiklik özeti notları | Herkese açık depo bağlantısı |
+| **Discord** | Yetkili kanallardan mesajlar, gömülü kartlar, ekler ve düzenleme güncellemeleri | Kanal kimliği veya doğrudan Discord mesaj bağlantısı |
+| **RSS / Atom** | Herhangi bir standart akıştan makaleler, podcastler, değişiklik günlükleri ve blog yazıları | Herhangi bir herkese açık RSS veya Atom akış bağlantısı |
+
+## Tarama, tekilleştirme ve sınırlar
+
+Repostify, üçüncü taraf hız sınırlarını tetiklemeden güncellemelerin hızlı ulaşması için aktif akışları dengeli bir tarama takvimiyle kontrol eder. Her abonelik, yeniden başlatmalar veya akış yenilemeleri sırasında bile aynı içeriğin asla iki kez paylaşılmaması için görülen gönderi kimliklerini takip eder.
+
+Kanalları temiz tutmak ve bir kaynak kanaldaki ani gönderi yoğunluğunun ardından taşmayı önlemek için Repostify tek bir tarama döngüsünde gönderilen ileti sayısını sınırlar ve aynı kanala yapılan teslimatlar arasında kısa bir bekleme süresi uygular. Giriş bilgisi gerektiren gizli veya ücretli kanallar otomatik olarak taranamaz.

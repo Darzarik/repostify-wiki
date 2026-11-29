@@ -1,0 +1,48 @@
+---
+title: Visual e filtros
+description: Personalize layouts em cartão e sem moldura, cores de marca, webhooks VIP, detecção antianúncio e filtros de palavras-chave.
+---
+
+# Visual e filtros
+
+Cada comunidade tem seu próprio estilo. Um servidor de notícias costuma preferir cartões embed bem estruturados com data, hora e botão para a fonte, enquanto um canal de arte ou mídia fica muito mais limpo sem caixas em volta das imagens. O Repostify permite definir padrões para o servidor inteiro e sobrescrever tudo por assinatura ou em cada chamada de `/repost`.
+
+## Modos de exibição
+
+O Repostify oferece dois estilos padrão disponíveis em todos os servidores, além de dois estilos com webhook para servidores com acesso VIP.
+
+No **Modo cartão** (`card`), cada postagem chega como um embed estruturado do Discord com barra colorida à esquerda, cabeçalho do autor, título e texto formatados, imagens ou galerias anexadas, data e hora originais e um botão opcional com link para a fonte.
+
+No **Modo sem moldura** (`noframe`), o Repostify publica texto limpo e mídia direto no chat sem caixa de embed. Os links são encapsulados para que o Discord não crie cartões automáticos duplicados abaixo da postagem.
+
+<MediaSlot
+  name="card-vs-noframe"
+  alt="Comparação lado a lado entre o modo cartão e o modo sem moldura"
+  caption="Compare o modo cartão com barra colorida e botão de fonte com a saída limpa sem moldura."
+/>
+
+Servidores com acesso VIP também podem ativar **Cartão com webhook** (`webhook_card`) e **Sem moldura com webhook** (`webhook_noframe`). Nos modos com webhook, o Repostify cria um webhook gerenciado no canal de destino e publica usando o nome e o avatar do canal de origem, deixando cada feed com aparência nativa do criador.
+
+## Cores e elementos visíveis
+
+Nos layouts em cartão, você pode informar qualquer cor HEX personalizada de 6 dígitos (como `#5865F2` para combinar com o azul do Repostify) ou manter `auto` para que cada plataforma use sua própria cor de destaque reconhecível. Você pode ativar ou desativar separadamente a linha do autor, o horário de publicação e o botão para o link original em qualquer assinatura.
+
+## Filtros de conteúdo
+
+Canais públicos costumam misturar atualizações úteis com publicações patrocinadas, retuítes ou conversas paralelas. Dentro do painel de qualquer assinatura no `/menu`, abra os controles de filtros para escolher o que deve passar.
+
+<MediaSlot
+  name="filters-panel"
+  alt="Controles de filtro de assinatura para antianúncio, reposts, somente mídia e palavras-chave"
+  caption="Combine filtros antianúncio, de reposts, de somente mídia e de palavras-chave por assinatura."
+/>
+
+- **Filtro antianúncio** identifica marcadores comuns de conteúdo patrocinado, tags promocionais e padrões de links de afiliados, ignorando essas postagens automaticamente.
+- **Ignorar reposts** descarta retuítes, encaminhamentos e compartilhamentos para que apenas publicações originais da fonte cheguem ao seu canal.
+- **Somente mídia** ignora atualizações só de texto e encaminha apenas postagens com imagens, vídeos ou anexos ricos.
+- **Lista de permissão de palavras-chave** exige que a publicação contenha pelo menos uma das palavras definidas antes de ser enviada. Ideal quando você quer apenas notas de atualização ou lançamentos de um feed muito movimentado.
+- **Lista de bloqueio de palavras-chave** ignora qualquer publicação que contenha palavras ou expressões que você prefira silenciar.
+
+## Menções seguras de cargos
+
+Você pode associar a menção de um cargo a qualquer assinatura ou comando `/repost` para avisar os membros interessados sempre que surgir novidade. Para evitar spam acidental no servidor inteiro, o Repostify bloqueia menções a `@everyone` e respeita as permissões de cargos com segurança.

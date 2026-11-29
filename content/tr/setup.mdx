@@ -1,0 +1,46 @@
+---
+title: Hızlı Başlangıç
+description: Repostify botunu bir Discord sunucusuna ekleme, izinleri ayarlama ve ilk kaynağınızı bağlama için adım adım rehber.
+---
+
+# Hızlı Başlangıç
+
+Repostify kurulumunu tamamlamak yaklaşık iki dakika sürer. Gönderilerin paylaşılmasını istediğiniz sunucuda yalnızca **Manage Server** iznine sahip olmanız yeterlidir.
+
+## Adım 1. Botu davet edin ve kanal izinlerini kontrol edin
+
+Repostify botunu sunucunuza ekleyin ve gönderilerin paylaşılacağı kanalın izin geçersiz kılmalarını açın. Kanal gizliyse veya yalnızca yetkili rollere açıksa Repostify rolünü bu kanala açıkça ekleyin.
+
+Bot her hedef kanalda aşağıdaki izinlere ihtiyaç duyar.
+
+- `View Channels` botun kanalı seçicide görebilmesi ve orada paylaşım yapabilmesi için.
+- Normal metin ve duyuru kanalları için `Send Messages`, ayrıca forum gönderileri veya alt başlıklarda paylaşım yapıyorsanız `Send Messages in Threads`.
+- Kart görünümü ve bağlantı biçimlendirmesi için `Embed Links`.
+- Gerektiğinde görselleri, galerileri ve medya dosyalarını doğrudan yükleyebilmek için `Attach Files`.
+- Discord mesajlarını iletiyor veya düzenlemeleri senkronize ediyorsanız `Read Message History`.
+
+<div className="rp-note">
+  Test gönderisi çalıştırırken izin hatası alırsanız önce kanal düzeyindeki izin geçersiz kılmalarını kontrol edin. `@everyone` üzerindeki reddedilmiş bir rol ayarı veya gizli kanal kilidi, sunucu genelindeki bot izinlerini geçersiz kılar.
+</div>
+
+## Adım 2. `/menu` üzerinden varsayılanları ayarlayın
+
+Yazı yazabildiğiniz herhangi bir kanalda `/menu` komutunu çalıştırın. Menü yalnızca sizin görebileceğiniz gizli bir mesaj olarak açılır, böylece herkese açık kanalları kalabalıklaştırmadan tüm ayarları yapabilirsiniz.
+
+**Ayarlar** bölümünden başlayın ve tercih ettiğiniz arayüz dilini ile varsayılan kanalı seçin. Varsayılan bir kanal belirlemek sonradan zaman kazandırır, çünkü her yeni abonelik ve hızlı yeniden paylaşım bu kanalı otomatik olarak devralabilir. Dilediğiniz zaman herhangi bir akışa tamamen farklı bir kanal atayabilirsiniz.
+
+<MediaSlot
+  name="menu-panel"
+  alt="Dil ve varsayılan kanalı yapılandırmak için /menu açılışı"
+  caption="Sunucu dilini, varsayılan kanalı ve bağlı akışları ayarlamak için /menu kullanın."
+/>
+
+## Adım 3. İlk kaynağınızı bağlayın
+
+`/menu` içinde **Kaynak Ekle** düğmesine tıklayın, platformu seçin ve kanal, içerik üreticisi veya RSS akışı için bağlantıyı ya da kullanıcı adını yapıştırın. Repostify kaynağı anında doğrular ve gönderilerin nasıl görüneceğini ince ayar yapabileceğiniz bir abonelik kartı oluşturur.
+
+Kaynak eklendikten sonra panelin içindeki **Test Gönderisi Gönder** düğmesine tıklayın. Repostify o kaynaktaki en güncel herkese açık içeriği alır ve hemen seçtiğiniz kanala gönderir. Böylece bir sonraki gerçek paylaşımı beklemeden izinleri, düzeni, medya görünümünü ve rol etiketlemelerini doğrulayabilirsiniz.
+
+## Eski gönderiler neden kanalınızı doldurmaz
+
+Yepyeni bir akış bağladığınızda Repostify o kanalın tüm geçmişini Discord kanalınıza yığmaz. Mevcut gönderileri görüldü olarak işaretler ve yalnızca abone olduktan sonra yayınlanan yeni gönderileri iletir (kısa yeniden başlatmaların ardından hiçbir şeyi kaçırmamanız için kısa bir yakalama penceresi uygulanır). Yeni bir gönderi hemen görünmezse kaynağın herkese açık olduğunu, aboneliğin duraklatılmadığını ve anahtar kelime veya medya filtrelerinizin o içeriği bilerek atlamadığını kontrol edin.

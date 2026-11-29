@@ -1,0 +1,48 @@
+---
+title: Görünüm ve Filtreler
+description: Kart ve çerçevesiz düzenleri, marka renklerini, VIP webhook profillerini, reklam algılamayı ve anahtar kelime filtrelerini özelleştirin.
+---
+
+# Görünüm ve Filtreler
+
+Her topluluğun kendine özgü bir tarzı vardır. Bir haber sunucusu genellikle zaman damgalı ve kaynak düğmeli düzenli gömülü kartları tercih ederken, medya veya sanat kanalı görsellerin etrafında kutu olmadan çok daha temiz görünür. Repostify tüm sunucu için varsayılan ayarlar belirlemenize ve bunları abonelik veya `/repost` çağrısı bazında geçersiz kılmanıza olanak tanır.
+
+## Görünüm modları
+
+Repostify tüm sunucularda kullanılabilen iki standart gönderim stili ve VIP erişimine sahip sunucular için iki webhook stili sunar.
+
+**Kart modu** (`card`) ile her gönderi sol tarafında renkli vurgu çubuğu, yazar başlığı, biçimlendirilmiş başlık ve gövde metni, görsel veya galeri ekleri, orijinal zaman damgası ve isteğe bağlı kaynak bağlantısı düğmesi içeren düzenli bir Discord gömülü kartı olarak gelir.
+
+**Çerçevesiz mod** (`noframe`) ile Repostify gömülü çerçeve olmadan temiz metin ve medyayı doğrudan sohbete gönderir. Bağlantılar, Discord tarafında gönderinizin altında yinelenen otomatik önizleme kartları oluşmayacak şekilde sarmalanır.
+
+<MediaSlot
+  name="card-vs-noframe"
+  alt="Kart modu ile Çerçevesiz modun yan yana karşılaştırması"
+  caption="Vurgu çubuklu ve kaynak düğmeli Kart modunu sade Çerçevesiz çıktı ile karşılaştırın."
+/>
+
+VIP erişimine sahip sunucular ayrıca **Webhook Kart** (`webhook_card`) ve **Webhook Çerçevesiz** (`webhook_noframe`) modlarını etkinleştirebilir. Webhook modlarında Repostify hedef kanalda yönetilen bir webhook oluşturur ve gönderileri kaynak kanalın adı ile avatarını kullanarak paylaşır, böylece her akış doğrudan kendi üreticisinden geliyormuş gibi görünür.
+
+## Renkler ve görünür öğeler
+
+Kart düzenleri için istediğiniz 6 haneli özel HEX rengini (örneğin Repostify marka mavisine uyması için `#5865F2`) girebilir veya her platformun kendi tanınabilir vurgu rengini kullanması için `auto` ayarında bırakabilirsiniz. Herhangi bir abonelik için yazar satırını, yayın zaman damgasını ve orijinal bağlantı düğmesini birbirinden bağımsız olarak açıp kapatabilirsiniz.
+
+## İçerik filtreleri
+
+Herkese açık kanallar genellikle faydalı güncellemeleri tanıtım gönderileri, retweetler veya konu dışı sohbetlerle karıştırır. `/menu` içindeki herhangi bir abonelik panelinden filtre kontrollerini açarak nelerin geçeceğine karar verin.
+
+<MediaSlot
+  name="filters-panel"
+  alt="Reklam engelleyici, yeniden paylaşımlar, yalnızca medya ve anahtar kelimeler için abonelik filtre kontrolleri"
+  caption="Abonelik başına reklam engelleyici, yeniden paylaşım, yalnızca medya ve anahtar kelime filtrelerini bir arada kullanın."
+/>
+
+- **Reklam Engelleyici filtresi** yaygın sponsorlu işaretlerini, tanıtım etiketlerini ve iş ortaklığı bağlantı kalıplarını algılar ve eşleşen gönderileri otomatik olarak atlar.
+- **Yeniden Paylaşımları Atla** retweetleri, iletilen mesajları ve paylaşılan repostları yok sayar, böylece yalnızca kaynaktan gelen özgün gönderiler kanalınıza ulaşır.
+- **Yalnızca Medya** sadece metin içeren güncellemeleri eler ve yalnızca görsel, video veya zengin ek barındıran gönderileri iletir.
+- **İzin Listesi anahtar kelimeleri** bir gönderinin paylaşılması için belirlediğiniz kelimelerden en az birini içermesini şart koşar. Gürültülü bir akıştan yalnızca yama notlarını veya sürüm duyurularını almak istediğinizde oldukça kullanışlıdır.
+- **Engelleme Listesi anahtar kelimeleri** sessize almak istediğiniz kelimeleri veya ifadeleri içeren tüm gönderileri atlar.
+
+## Güvenli rol etiketlemeleri
+
+Yeni paylaşımlardan ilgili üyelerin haberdar olması için herhangi bir aboneliğe veya `/repost` komutuna rol etiketlemesi atayabilirsiniz. Yanlışlıkla sunucu çapında spam oluşmasını önlemek için Repostify `@everyone` etiketlemelerini engeller ve rol izinlerine tam uyum sağlar.

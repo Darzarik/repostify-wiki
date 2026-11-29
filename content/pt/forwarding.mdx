@@ -1,0 +1,36 @@
+---
+title: Encaminhamento entre servidores
+description: Encaminhe mensagens de qualquer servidor do Discord para o seu próprio servidor usando o menu de clique direito e o seletor multisservidor.
+---
+
+# Encaminhamento entre servidores
+
+Às vezes as melhores novidades estão em outro servidor do Discord onde você não pode adicionar bots. O Repostify resolve isso com uma integração pessoal (User Install) que permite clicar com o botão direito em qualquer mensagem de qualquer servidor, ou até em mensagens diretas, e encaminhá-la direto para o seu servidor.
+
+## Como funciona a configuração
+
+Primeiro informe ao Repostify onde as mensagens encaminhadas devem cair no seu servidor. Abra `/menu` no seu servidor, acesse a seção **Encaminhamento do Discord** e escolha o canal de destino. Repita essa etapa em cada servidor que você gerencia se quiser alternar entre vários destinos.
+
+Depois instale o aplicativo Repostify na sua conta pessoal do Discord (User Install). Assim que estiver instalado, a ação do botão direito fica disponível em todo o Discord sem precisar que o bot esteja no servidor de origem.
+
+## Como encaminhar uma mensagem
+
+Abra qualquer servidor ou mensagem direta, clique com o botão direito na mensagem que deseja salvar ou compartilhar, passe o cursor sobre **Apps** e clique em **Repostify Repost**.
+
+O passo seguinte depende de quantos servidores de destino você configurou. Se o Repostify encontrar apenas um servidor onde você tem canal de encaminhamento configurado e permissão para publicar, a mensagem é enviada na hora com uma breve confirmação privada. Se você tiver dois ou mais servidores configurados, o Repostify abre um menu suspenso privado visível só para você para escolher o servidor exato antes do envio.
+
+<MediaSlot
+  name="cross-server-picker"
+  alt="Menu de contexto Apps e seletor privado de vários servidores de destino"
+  caption="Quando vários servidores de destino estão configurados, o Repostify exibe um seletor privado antes de encaminhar."
+/>
+
+## Segurança de permissões e sincronização de edições
+
+O Repostify verifica sua participação e suas permissões no canal do servidor de destino antes de entregar qualquer mensagem encaminhada. Você só pode encaminhar para servidores onde é um membro autorizado com acesso ao canal de destino, e remover o bot de um servidor retira esse servidor automaticamente da sua lista de destinos.
+
+Quando uma mensagem é encaminhada de um canal que o Repostify monitora ativamente, edições posteriores feitas na mensagem original também podem ser sincronizadas na cópia encaminhada para manter os avisos sempre atualizados.
+
+<div className="rp-note">
+  Como os comandos de barra são restritos a instalações em servidores, instalar o Repostify na sua conta para encaminhamento com o botão direito não polui com `/menu` nem `/repost` os servidores onde o bot não está instalado.
+</div>

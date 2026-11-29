@@ -1,0 +1,45 @@
+---
+title: Befehle
+description: Vollständige Anleitung zu /menu, /repost, /help und dem Verhalten von Slash-Befehlen auf verschiedenen Servern.
+---
+
+# Befehle
+
+Repostify hält seine Befehlsliste bewusst kompakt, damit Admins und Mitglieder keine Dutzenden Unterbefehle auswendig lernen müssen. Alles rund um laufende Feeds findest du in `/menu`, während einmalige Reposts über `/repost` laufen.
+
+Slash-Befehle sind ausschließlich für Server-Installationen registriert. Wenn du Repostify auf deinem persönlichen Discord-Konto für serverübergreifende Weiterleitungen installierst, erscheinen `/menu`, `/repost` und `/help` nicht auf Servern, auf denen der Bot nicht installiert ist.
+
+## `/menu`
+
+Mit `/menu` öffnest du das komplette Server-Dashboard als flüchtige Nachricht, die nur für dich sichtbar ist. Zum Öffnen benötigst du die Berechtigung **Manage Server**.
+
+Im Dashboard kannst du aktive Abonnements durchsuchen (standardmäßig bis zu 5 pro Server), einzelne Feeds pausieren oder fortsetzen, ohne deren Einstellungen zu verlieren, Zielkanal oder erwähnte Rolle ändern, die Beitragsformatierung anpassen, Anti-Werbung- und Schlüsselwortfilter bearbeiten, Discord-Weiterleitungsziele einrichten und die Serversprache zwischen 11 Sprachen wechseln.
+
+## `/repost`
+
+Nutze `/repost`, wenn du einen einzelnen Beitrag sofort senden möchtest, ohne ein dauerhaftes Abonnement anzulegen. Füge einen Link von einer der 14 unterstützten Plattformen ein oder kopiere einen direkten Discord-Nachrichtenlink aus einem Kanal, den der Bot lesen kann.
+
+| Option | Erforderlich | Wirkung |
+| --- | --- | --- |
+| `url` | Ja | Link zu einem Beitrag, Video, Kanal, Release oder einer Discord-Nachricht |
+| `channel` | Nein | Zielkanal oder Thread (verwendet den aktuellen Kanal, wenn nicht angegeben) |
+| `mode` | Nein | Ausgabeformat (`card`, `noframe` oder die VIP-Webhook-Modi `webhook_card` und `webhook_noframe`) |
+| `color` | Nein | HEX-Farbe für den Kartenrand wie `#5865F2` oder `auto` für die jeweilige Plattformfarbe |
+| `author` | Nein | Autorenzeile ein- oder ausblenden (`true` oder `false`) |
+| `timestamp` | Nein | Ursprünglichen Veröffentlichungszeitpunkt ein- oder ausblenden (`true` oder `false`) |
+| `link_button` | Nein | Button mit Link zum Originalbeitrag ein- oder ausblenden (`true` oder `false`) |
+| `mention_role` | Nein | Eine bestimmte Rolle zusammen mit dem Beitrag erwähnen (`@everyone` ist niemals erlaubt) |
+
+<MediaSlot
+  name="repost-command"
+  alt="Beispiel für den Befehl /repost mit einer formatierten Karte in Discord"
+  caption="Mit /repost wird der Beitrag formatiert und direkt in den gewählten Kanal gesendet."
+/>
+
+### Praktische Beispiele für `/repost`
+
+Wenn du eine Ankündigung als saubere Karte mit Rollenbenachrichtigung in einen anderen Kanal spiegeln möchtest, übergib `url`, `channel` und `mention_role`. Möchtest du eine Fotogalerie oder einen Videoclip ohne Embed-Rahmen teilen, setze `mode` auf `noframe` und `link_button` auf `false`. Lässt du `color` weg oder setzt es auf `auto`, wählt Repostify automatisch die typische Akzentfarbe der jeweiligen Quellplattform.
+
+## `/help`
+
+Zeigt die aktuelle Bot-Version, eine kompakte Übersicht der verfügbaren Befehle und kurze Tipps für den Einstieg an. Jedes Mitglied mit der Berechtigung, Anwendungsbefehle in einem Kanal zu nutzen, kann `/help` ausführen.

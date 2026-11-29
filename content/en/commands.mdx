@@ -1,0 +1,45 @@
+---
+title: Commands
+description: Complete guide to /menu, /repost, /help, and how slash commands behave across servers.
+---
+
+# Commands
+
+Repostify keeps its command list intentionally small so administrators and members do not have to memorize dozens of subcommands. Everything related to ongoing feeds lives inside `/menu`, while one-off reposts use `/repost`.
+
+Slash commands are registered for server installations only. If you install Repostify on your personal Discord account for cross-server forwarding, `/menu`, `/repost`, and `/help` will not appear on servers that do not have the bot installed.
+
+## `/menu`
+
+Running `/menu` opens the full server dashboard as an ephemeral message visible only to you. You need the **Manage Server** permission to open it.
+
+Inside the dashboard you can browse active subscriptions (up to 5 per server by default), pause or resume individual feeds without losing their settings, change the destination channel or mention role, customize post formatting, edit anti-ad and keyword filters, configure Discord forwarding targets, and switch the server language across 11 locales.
+
+## `/repost`
+
+Use `/repost` when you want to send a single post immediately without creating a permanent subscription. Paste a link from any of the 14 supported platforms, or paste a direct Discord message link from a channel the bot can read.
+
+| Option | Required | What it controls |
+| --- | --- | --- |
+| `url` | Yes | Link to a post, video, channel, release, or Discord message |
+| `channel` | No | Target channel or thread (uses the current channel if omitted) |
+| `mode` | No | Output format (`card`, `noframe`, or VIP webhook modes `webhook_card` and `webhook_noframe`) |
+| `color` | No | Hex color for the card border such as `#5865F2`, or `auto` to match the platform color |
+| `author` | No | Toggle the author header (`true` or `false`) |
+| `timestamp` | No | Toggle the original publish timestamp (`true` or `false`) |
+| `link_button` | No | Toggle the button linking back to the original post (`true` or `false`) |
+| `mention_role` | No | Ping a specific role along with the post (`@everyone` is never allowed) |
+
+<MediaSlot
+  name="repost-command"
+  alt="Example of /repost command delivering a formatted card in Discord"
+  caption="Running /repost formats the post and delivers it directly to the chosen channel."
+/>
+
+### Practical ways to use `/repost`
+
+If you want to mirror an announcement into another channel with a clean card and role alert, pass `url`, `channel`, and `mention_role`. If you want to share a photo gallery or video clip without an embed box around it, pass `mode` set to `noframe` and `link_button` set to `false`. When you leave `color` unset or set it to `auto`, Repostify picks the native accent color of the source platform automatically.
+
+## `/help`
+
+Displays the current bot version, a compact overview of available commands, and quick tips for getting started. Any member with permission to use application commands in a channel can run `/help`.

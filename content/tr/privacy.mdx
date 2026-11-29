@@ -1,0 +1,102 @@
+---
+title: Gizlilik Politikası
+description: Repostify Discord uygulaması için Gizlilik Politikası.
+---
+
+# Gizlilik Politikası
+
+<div className="rp-legal-meta">
+  <div><strong>Yürürlük Tarihi</strong> 28 Kasım 2026</div>
+  <div><strong>Son Güncelleme</strong> 29 Kasım 2026</div>
+  <div><strong>Kapsam</strong> Repostify Discord Uygulaması</div>
+</div>
+
+Bu Gizlilik Politikası, Repostify Discord uygulamasının ("Repostify", "Hizmet", "biz", "bizim") hangi bilgileri topladığını, bu bilgilerin nasıl kullanıldığını ve korunduğunu, ne kadar süre saklandığını ve verilerinizle ilgili haklarınızı açıklar.
+
+Repostify uygulamasını bir Discord sunucusuna ekleyerek, Discord hesabınıza kurarak veya herhangi bir komutunu ya da bağlam menüsünü kullanarak bu politikada açıklanan veri uygulamalarını kabul etmiş olursunuz.
+
+## 1. Temel gizlilik yaklaşımı
+
+Repostify en az veri erişimiyle çalışacak şekilde tasarlanmıştır. Uygulama varsayılan olarak Discord ayrıcalıklı Gateway izinlerini talep etmez (`Presence Intent`, `Server Members Intent` ve `Message Content Intent` devre dışı kalır). Yalnızca açıkça seçtiğiniz kanallara gönderi iletmek için gereken teknik Discord tanımlayıcılarını ve yapılandırma parametrelerini saklarız.
+
+## 2. Topladığımız ve sakladığımız bilgiler
+
+| Kategori | Saklanan veriler | Amaç |
+| --- | --- | --- |
+| **Sunucu yapılandırması** | Discord Sunucu Kimliği, seçilen arayüz dili, varsayılan hedef Kanal Kimliği, isteğe bağlı köprü Kanal Kimliği, varsayılan biçimlendirme ve filtre ayarları, güncelleme zaman damgası | Yöneticilerin Repostify ayarlarını sunucularında nasıl yapılandırdığını hatırlamak |
+| **Akış abonelikleri** | Discord Sunucu Kimliği, hedef Kanal Kimliği, isteğe bağlı etiketleme Rol Kimliği, platform türü, herkese açık kaynak bağlantısı veya kullanıcı adı, görünüm tercihleri, filtre anahtar kelimeleri ve bayrakları, teslimat durum sayaçları ve webhook modu etkinleştirildiğinde bot tarafından oluşturulan webhook kimlik bilgileri | Yapılandırılan herkese açık kaynakları taramak ve yeni içerikleri seçilen biçim ve filtrelerle paylaşmak |
+| **Kişisel iletme hedefleri** | Discord Kullanıcı Kimliği, seçilen hedef Sunucu Kimlikleri ve Kanal Kimlikleri, tercih edilen görünüm biçimi, arayüz dili | Manuel yeniden paylaşımları iletmek ve sunucular arası seçicide yapılandırdığınız sunucuları göstermek |
+| **Yinelenen içerik ve düzenleme takibi** | Kaynak gönderi kimlikleri, hedef Kanal Kimlikleri, iletilen Discord Mesaj Kimlikleri, zaman damgaları | Aynı içeriğin tekrar paylaşılmasını önlemek ve düzenlendiğinde iletilen Discord mesajlarını güncellemek |
+
+Veritabanımızda sunucu sohbet günlüklerinin, özel mesajların, tam gönderi metinlerinin veya indirilen medya dosyalarının arşivlerini oluşturmayız.
+
+## 3. Geçici bellek içi işleme
+
+Bazı eylemler, içeriği kalıcı depolamaya yazmadan geçici bellekte kısa süreli işleme gerektirir.
+
+- `/menu`, `/repost`, `/help` veya mesaj yeniden paylaşma bağlam menüsünü çalıştırdığınızda Discord, Repostify uygulamasının izinleri doğrulayabilmesi ve isteğinizi yerine getirebilmesi için etkileşim üst verilerini (Kullanıcı Kimliği, Sunucu Kimliği, Kanal Kimliği, dil ayarı ve seçilen komut seçenekleri veya hedef mesaj) gönderir.
+- Bir Discord mesajını ilettiğinizde metni, gömülü kartları ve ek bağlantıları yalnızca yeniden paylaşımı göndermeye yetecek süre boyunca (veya bir hedef sunucu seçerken en fazla 5 dakika) bellekte tutulur ve ardından silinir.
+- Harici platformlardan alınan herkese açık gönderiler, teslim edilmeden önce filtreleme ve biçimlendirme amacıyla bellekte işlenir.
+
+## 4. Asla toplamadığımız bilgiler
+
+Repostify aşağıdaki verilerin hiçbirini toplamaz, talep etmez veya saklamaz.
+
+- Discord sunucularındaki veya özel mesajlardaki tam sohbet geçmişi
+- Sunucu üye listeleri, kullanıcı çevrimiçi durumu, oyun etkinliği veya sesli kanal etkinliği
+- Discord hesap şifreleri, kullanıcı yetkilendirme belirteçleri veya fatura ve ödeme bilgileri
+- Tarayıcı izleme çerezleri, reklam tanımlayıcıları veya hizmetler arası davranışsal profiller
+
+## 5. Bilgileri nasıl kullanırız
+
+Toplanan ve geçici olarak işlenen bilgileri yalnızca aşağıdaki amaçlar doğrultusunda işleriz.
+
+1. Sunucu yöneticileri tarafından yapılandırılan herkese açık akışları kontrol etmek ve güncellemeleri seçilen kanallara göndermek.
+2. Kullanıcı tarafından yapılandırılan biçimlendirme, rol etiketleme ve içerik filtrelerini uygulamak.
+3. Herhangi bir mesajı kanallar veya sunucular arasında iletmeden önce Discord sunucu üyeliğini ve kanal izinlerini doğrulamak.
+4. Yinelenen gönderileri önlemek, bekleme sürelerini ve hız sınırlarını uygulamak ve iletilen Discord mesajlarındaki düzenlemeleri senkronize etmek.
+5. Güvenilirliği korumak, teknik hataları teşhis etmek ve yetkisiz kanal erişimi ya da geçersiz bağlantı hedefleri gibi kötüye kullanımları engellemek.
+
+Discord kullanıcı veya sunucu verilerini asla satmaz, kiralamaz veya ticaretini yapmayız. Discord kullanıcı verilerini veya mesaj içeriklerini yapay zeka ya da makine öğrenimi modellerini eğitmek için asla kullanmayız.
+
+## 6. Üçüncü taraf hizmetler ve veri paylaşımı
+
+Repostify, işlevlerini yerine getirmek için yalnızca gönderilerin tesliminde doğrudan yer alan hizmetlerle veri alışverişinde bulunur.
+
+- **Discord API**, kendi Gizlilik Politikası kapsamında komutları, izin kontrollerini, webhook işlemlerini ve biçimlendirilmiş gönderileri alır ve iletir.
+- **Harici içerik platformları**, sunucu yöneticileri tarafından yapılandırılan herkese açık kanalları, profilleri veya akışları okumak için standart giden istekler alır (Telegram, VK, YouTube, X, Bluesky, Reddit, Twitch, Kick, TikTok, Instagram, GitHub, Boosty ve RSS veya Atom akışları).
+- **Herkese açık akış ve medya uyumluluk hizmetleri**, harici bir platform doğrudan erişimi kısıtladığında sorgulanabilir. Bu tür isteklerde yalnızca herkese açık akış bağlantısı veya herkese açık medya bağlantısı gönderilir. Discord Kullanıcı Kimlikleri, Sunucu Kimlikleri ve özel Discord mesajları hiçbir zaman harici içerik platformları veya akış hizmetleriyle paylaşılmaz.
+
+## 7. Veri saklama ve otomatik silme
+
+Yapılandırma ve takip kayıtlarını yalnızca aktif bot özellikleri için gerekli olduğu sürece saklarız.
+
+- 30 günden eski iletilen mesaj takip kayıtları düzenli bir takvimle otomatik olarak temizlenir. 30 günden eski görülen gönderi kimlikleri, tekrar paylaşımı önlemek amacıyla aktif abonelik başına en güncel 100 gönderi kimliği korunarak temizlenir.
+- `/menu` içinde bir aboneliği silmek, bu aboneliği ve ilişkili tüm takip kayıtlarını anında kaldırır.
+- Repostify botunu bir Discord sunucusundan kaldırmak veya atmak, o Sunucu Kimliği ile ilişkili tüm kayıtlı sunucu ayarlarını, abonelikleri ve iletme hedeflerini otomatik olarak siler.
+- Bir Discord kanalını silmek, o kanala bağlı abonelikleri otomatik olarak devre dışı bırakır ve o kanala işaret eden kayıtlı iletme hedeflerini kaldırır.
+- Doğrulanmış manuel silme talepleri 30 gün içinde işleme alınır.
+
+## 8. Veri güvenliği
+
+Tüm yapılandırma verileri, diğer Discord sunucularının veya kullanıcılarının erişemediği yalıtılmış bir veritabanında saklanır. Repostify her komut ve sunucular arası iletme isteğinde katı izin kontrolleri uygular, özel veya yerel ağ adreslerine yönelik giden istekleri kısıtlar ve farklı kaynaklara yönlendirmelerde yetkilendirme başlıklarını temizler. Hiçbir çevrimiçi hizmet mutlak güvenliği garanti edemese de saklanan tanımlayıcıları ve yapılandırma verilerini korumak için makul teknik önlemler alırız.
+
+## 9. Gizlilik haklarınız
+
+Yaşadığınız yere bağlı olarak (Avrupa Ekonomik Alanı ve Birleşik Krallık kapsamındaki GDPR veya Kaliforniya kapsamındaki CCPA ve CPRA dahil), hesabınız veya sunucunuz için saklanan tanımlayıcılara erişim talep etme, hatalı ayarların düzeltilmesini isteme veya saklanan verilerinizin silinmesini talep etme hakkına sahip olabilirsiniz.
+
+Sunucu yöneticileri diledikleri zaman `/menu` üzerinden sunucu ayarlarını ve aboneliklerini doğrudan görüntüleyebilir, düzenleyebilir veya silebilir ya da Repostify botunu sunucudan kaldırarak tüm sunucu verilerinin otomatik olarak silinmesini başlatabilir. Bireysel kullanıcılar istedikleri zaman kişisel iletmeyi kullanmayı bırakabilir ve Discord Kullanıcı Ayarları içindeki Yetkili Uygulamalar bölümünden uygulamanın yetkisini kaldırabilir.
+
+## 10. Çocukların gizliliği
+
+Repostify, Discord Hizmet Şartları uyarınca Discord kullanmak için gereken asgari yaşın (en az 13 yaş veya ülkenizde dijital onay için gereken daha yüksek yaş) altındaki kişiler için tasarlanmamıştır. Bu yaşın altındaki çocuklara ait verileri bilerek saklamayız.
+
+## 11. Bu politikadaki değişiklikler
+
+Özellikler veya yasal gereklilikler değiştiğinde bu Gizlilik Politikasını güncelleyebiliriz. Bu sayfanın üst kısmındaki Son Güncelleme tarihi en son revizyonu yansıtır. Bir güncellemeden sonra Repostify kullanmaya devam etmeniz, güncellenmiş politikayı kabul ettiğiniz anlamına gelir.
+
+## 12. İletişim
+
+Bu Gizlilik Politikası hakkında sorularınız varsa veya bir veri erişim ya da silme talebi göndermek istiyorsanız lütfen Repostify Discord uygulama profilinde listelenen resmi destek kanalı veya geliştirici iletişim adresi üzerinden bize ulaşın.
+
+İlgili belge [Hizmet Şartları](/tr/terms).

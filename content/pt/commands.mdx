@@ -1,0 +1,45 @@
+---
+title: Comandos
+description: Guia completo de /menu, /repost, /help e de como os comandos de barra funcionam entre servidores.
+---
+
+# Comandos
+
+O Repostify mantém sua lista de comandos enxuta de propósito para que administradores e membros não precisem decorar dezenas de subcomandos. Tudo o que envolve feeds contínuos fica dentro do `/menu`, enquanto envios pontuais usam `/repost`.
+
+Os comandos de barra são registrados apenas para instalações em servidores. Se você instalar o Repostify na sua conta pessoal do Discord para encaminhamento entre servidores, `/menu`, `/repost` e `/help` não aparecerão em servidores onde o bot não estiver instalado.
+
+## `/menu`
+
+Executar `/menu` abre o painel completo do servidor como uma mensagem efêmera visível somente para você. É necessário ter a permissão **Manage Server** para abri-lo.
+
+Dentro do painel você pode ver as assinaturas ativas (até 5 por servidor por padrão), pausar ou retomar feeds individuais sem perder a configuração, alterar o canal de destino ou o cargo mencionado, personalizar o formato das postagens, editar filtros antianúncio e de palavras-chave, configurar destinos de encaminhamento do Discord e alternar o idioma do servidor entre 11 idiomas.
+
+## `/repost`
+
+Use `/repost` quando quiser enviar uma única publicação imediatamente sem criar uma assinatura fixa. Cole um link de qualquer uma das 14 plataformas compatíveis ou cole um link direto de mensagem do Discord de um canal que o bot possa ler.
+
+| Opção | Obrigatória | O que controla |
+| --- | --- | --- |
+| `url` | Sim | Link de uma publicação, vídeo, canal, lançamento ou mensagem do Discord |
+| `channel` | Não | Canal ou tópico de destino (usa o canal atual se omitido) |
+| `mode` | Não | Formato de saída (`card`, `noframe` ou modos webhook VIP `webhook_card` e `webhook_noframe`) |
+| `color` | Não | Cor hexadecimal da borda do cartão como `#5865F2`, ou `auto` para seguir a cor da plataforma |
+| `author` | Não | Ativa ou desativa o cabeçalho do autor (`true` ou `false`) |
+| `timestamp` | Não | Ativa ou desativa a data e hora originais da publicação (`true` ou `false`) |
+| `link_button` | Não | Ativa ou desativa o botão com link para a publicação original (`true` ou `false`) |
+| `mention_role` | Não | Menciona um cargo específico junto com a publicação (`@everyone` nunca é permitido) |
+
+<MediaSlot
+  name="repost-command"
+  alt="Exemplo do comando /repost entregando um cartão formatado no Discord"
+  caption="Ao executar /repost, a publicação é formatada e enviada diretamente ao canal escolhido."
+/>
+
+### Formas práticas de usar `/repost`
+
+Se quiser espelhar um aviso em outro canal com cartão organizado e alerta para um cargo, informe `url`, `channel` e `mention_role`. Se preferir compartilhar uma galeria de fotos ou um clipe de vídeo sem caixa de embed ao redor, defina `mode` como `noframe` e `link_button` como `false`. Quando `color` fica em branco ou definido como `auto`, o Repostify aplica automaticamente a cor de destaque nativa da plataforma de origem.
+
+## `/help`
+
+Exibe a versão atual do bot, um resumo direto dos comandos disponíveis e dicas rápidas para começar. Qualquer membro com permissão para usar comandos de aplicativo no canal pode executar `/help`.

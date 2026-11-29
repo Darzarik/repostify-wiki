@@ -1,0 +1,57 @@
+---
+title: Repostify
+description: Documentation de Repostify, un bot Discord pour les flux automatisés, les reposts instantanés et le transfert de messages entre serveurs.
+---
+
+<div className="rp-hero">
+  <div className="rp-badge">Application Discord</div>
+  <h1 className="rp-hero-title">Repostify <span>Docs</span></h1>
+  <p className="rp-hero-desc">
+    Recevez les publications de Telegram, YouTube, VK, Twitch, X, RSS et d'autres serveurs Discord directement dans vos salons, sans multiplier les bots ni subir d'aperçus de liens encombrants.
+  </p>
+  <div className="rp-actions">
+    <a className="rp-btn-primary" href="./setup/">Démarrage rapide</a>
+    <a className="rp-btn-secondary" href="./commands/">Guide des commandes</a>
+  </div>
+</div>
+
+## Comment fonctionne Repostify
+
+La plupart des serveurs finissent par faire tourner trois ou quatre bots différents juste pour suivre une chaîne YouTube, relayer des actualités Telegram, annoncer des streams Twitch et copier des annonces d'un autre serveur Discord. Repostify rassemble tous ces flux au même endroit et vous permet de tout configurer directement dans Discord via `/menu`.
+
+Lorsque vous connectez une source, Repostify la vérifie à intervalle régulier, écarte la publicité, les reposts ou les publications hors sujet selon vos règles, puis publie les nouveautés dans le salon que vous avez choisi. Vous pouvez conserver la carte embed par défaut avec sa barre d'accentuation colorée, opter pour un affichage épuré sans cadre avec médias et aperçus de liens masqués, ou utiliser des profils webhook personnalisés sur les serveurs VIP.
+
+Au-delà des flux automatisés, Repostify fonctionne aussi à la demande. Lancez `/repost` dès que vous souhaitez partager un lien isolé dans un salon avec une mise en forme propre, ou installez l'application sur votre compte Discord pour faire un clic droit sur n'importe quel message de n'importe quel serveur et l'envoyer directement vers votre propre communauté.
+
+<MediaSlot
+  name="menu-panel"
+  alt="Panneau de contrôle interactif /menu de Repostify dans Discord"
+  caption="Tous les paramètres du serveur, les abonnements et les filtres se gèrent directement dans Discord via /menu."
+/>
+
+## Pensé pour limiter le bruit et respecter la vie privée
+
+Par défaut, Repostify fonctionne sans les intents Gateway privilégiés de Discord. Il ne lit pas les discussions générales du serveur, n'enregistre pas les listes de membres et ne conserve aucune copie d'anciennes conversations. Les commandes slash restent limitées aux serveurs sur lesquels le bot est réellement installé, si bien qu'installer l'application personnelle pour le transfert inter-serveurs n'encombre jamais les menus de commandes sur d'autres serveurs.
+
+L'interface est entièrement traduite en 11 langues, dont l'anglais (États-Unis et Royaume-Uni), le russe, l'ukrainien, l'espagnol, le portugais (Brésil), l'allemand, le français, le turc, le polonais et le japonais. Chaque serveur peut choisir sa propre langue par défaut dans `/menu`.
+
+## Par où continuer
+
+<div className="rp-grid">
+  <a className="rp-card" href="./setup/">
+    <div className="rp-card-title"><span className="rp-card-dot" />Démarrage rapide</div>
+    <p className="rp-card-text">Invitez le bot, vérifiez les autorisations des salons, connectez votre premier flux et envoyez un message de test.</p>
+  </a>
+  <a className="rp-card" href="./commands/">
+    <div className="rp-card-title"><span className="rp-card-dot" />Commandes</div>
+    <p className="rp-card-text">Tour d'horizon complet de /menu, des options de /repost avec exemples et de /help.</p>
+  </a>
+  <a className="rp-card" href="./forwarding/">
+    <div className="rp-card-title"><span className="rp-card-dot" />Transfert inter-serveurs</div>
+    <p className="rp-card-text">Faites un clic droit sur un message depuis n'importe quel serveur, gérez plusieurs serveurs de destination et synchronisez les modifications.</p>
+  </a>
+  <a className="rp-card" href="./customization/">
+    <div className="rp-card-title"><span className="rp-card-dot" />Style et filtres</div>
+    <p className="rp-card-text">Choisissez le rendu carte ou sans cadre, définissez vos couleurs HEX et bloquez les publicités ou mots-clés indésirables.</p>
+  </a>
+</div>

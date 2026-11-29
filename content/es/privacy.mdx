@@ -1,0 +1,102 @@
+---
+title: Política de privacidad
+description: Política de privacidad de la aplicación de Discord Repostify.
+---
+
+# Política de privacidad
+
+<div className="rp-legal-meta">
+  <div><strong>Fecha de entrada en vigor</strong> 28 de noviembre de 2026</div>
+  <div><strong>Última actualización</strong> 29 de noviembre de 2026</div>
+  <div><strong>Aplica a</strong> Aplicación de Discord Repostify</div>
+</div>
+
+Esta Política de privacidad explica qué información recopila la aplicación de Discord Repostify ("Repostify", "el Servicio", "nosotros", "nuestro"), cómo se utiliza y protege, durante cuánto tiempo se conserva y qué derechos tienes sobre tus datos.
+
+Al añadir Repostify a un servidor de Discord, instalarla en tu cuenta de Discord o usar cualquiera de sus comandos o menús contextuales, reconoces las prácticas de datos descritas en esta política.
+
+## 1. Enfoque principal de privacidad
+
+Repostify está diseñada para funcionar con el mínimo acceso posible a datos. De forma predeterminada, la aplicación no solicita intents privilegiados de la Gateway de Discord (`Presence Intent`, `Server Members Intent` y `Message Content Intent` permanecen desactivados). Solo almacenamos los identificadores técnicos de Discord y los parámetros de configuración necesarios para entregar publicaciones en los canales que seleccionas de forma explícita.
+
+## 2. Información que recopilamos y almacenamos
+
+| Categoría | Datos almacenados | Finalidad |
+| --- | --- | --- |
+| **Configuración del servidor** | ID del servidor de Discord, idioma de interfaz elegido, ID del canal de destino predeterminado, ID opcional de canal puente, ajustes predeterminados de formato y filtros, marca de tiempo de actualización | Recordar cómo configuraron Repostify los administradores en su servidor |
+| **Suscripciones de feeds** | ID del servidor de Discord, ID del canal de destino, ID opcional del rol a mencionar, tipo de plataforma, URL o identificador público de la fuente, preferencias de visualización, palabras clave e indicadores de filtros, contadores de estado de entrega y credenciales de webhook creadas por el bot cuando el modo webhook está activo | Consultar las fuentes públicas configuradas y publicar novedades con el formato y los filtros elegidos |
+| **Destinos personales de reenvío** | ID de usuario de Discord, IDs de servidores y canales de destino elegidos, formato de visualización preferido, idioma de la interfaz | Entregar reposts manuales y mostrar tus servidores configurados en el selector entre servidores |
+| **Control de duplicados y ediciones** | IDs de publicaciones de origen, IDs de canales de destino, IDs de mensajes de Discord reenviados, marcas de tiempo | Evitar publicaciones duplicadas y actualizar mensajes de Discord reenviados cuando se editan |
+
+No creamos archivos de registros de chat de servidores, mensajes directos, texto completo de publicaciones ni archivos multimedia descargados en nuestra base de datos.
+
+## 3. Procesamiento temporal en memoria
+
+Algunas acciones requieren un procesamiento breve en memoria volátil sin escribir contenido en almacenamiento permanente.
+
+- Cuando ejecutas `/menu`, `/repost`, `/help` o el menú contextual de reenvío de mensajes, Discord envía metadatos de la interacción (ID de usuario, ID de servidor, ID de canal, idioma y opciones seleccionadas o mensaje objetivo) para que Repostify verifique los permisos y cumpla tu solicitud.
+- Cuando reenvías un mensaje de Discord, su texto, embeds y enlaces a archivos adjuntos permanecen en memoria solo el tiempo necesario para enviar el repost (o hasta 5 minutos mientras eliges un servidor de destino), tras lo cual se descartan.
+- Las publicaciones públicas obtenidas de plataformas externas se procesan en memoria para aplicar filtros y formato antes de su entrega.
+
+## 4. Información que nunca recopilamos
+
+Repostify no recopila, solicita ni almacena ninguno de los siguientes datos.
+
+- Historial completo de chat de servidores de Discord ni de mensajes directos privados
+- Listas de miembros de servidores, estado de conexión, actividad de juegos ni actividad en canales de voz
+- Contraseñas de cuentas de Discord, tokens de autorización de usuario ni información de facturación o pago
+- Cookies de seguimiento en navegadores, identificadores publicitarios ni perfiles de comportamiento entre servicios
+
+## 5. Cómo usamos la información
+
+Procesamos la información recopilada y temporal estrictamente para los siguientes fines.
+
+1. Consultar los feeds públicos configurados por los administradores del servidor y publicar novedades en los canales seleccionados.
+2. Aplicar el formato, las menciones de roles y los filtros de contenido configurados por el usuario.
+3. Verificar la pertenencia al servidor de Discord y los permisos del canal antes de reenviar cualquier mensaje entre canales o servidores.
+4. Evitar publicaciones duplicadas, aplicar pausas y límites de frecuencia, y sincronizar ediciones en mensajes de Discord reenviados.
+5. Mantener la estabilidad, diagnosticar errores técnicos y bloquear usos indebidos como accesos no autorizados a canales o destinos URL no válidos.
+
+Nunca vendemos, alquilamos ni comerciamos con datos de usuarios o servidores de Discord. Nunca utilizamos datos de usuarios de Discord ni contenido de mensajes para entrenar modelos de inteligencia artificial o aprendizaje automático.
+
+## 6. Servicios de terceros y compartición de datos
+
+Para cumplir sus funciones, Repostify intercambia datos únicamente con los servicios involucrados directamente en la entrega de publicaciones.
+
+- **API de Discord** recibe y entrega comandos, comprobaciones de permisos, acciones de webhooks y publicaciones con formato conforme a la propia Política de privacidad de Discord.
+- **Plataformas externas de contenido** reciben solicitudes salientes estándar para leer canales públicos, perfiles o feeds configurados por los administradores del servidor (Telegram, VK, YouTube, X, Bluesky, Reddit, Twitch, Kick, TikTok, Instagram, GitHub, Boosty y feeds RSS o Atom).
+- **Servicios públicos de compatibilidad de feeds y archivos multimedia** pueden ser consultados cuando una plataforma externa restringe el acceso directo. En esas solicitudes solo se envía la URL pública del feed o del recurso multimedia. Nunca se comparten IDs de usuario de Discord, IDs de servidor ni mensajes privados de Discord con plataformas externas ni servicios de feeds.
+
+## 7. Conservación de datos y eliminación automática
+
+Conservamos los registros de configuración y seguimiento solo durante el tiempo necesario para las funciones activas del bot.
+
+- Los registros de seguimiento de mensajes reenviados con más de 30 días se purgan de forma automática con una programación periódica. Los IDs de publicaciones ya vistas con más de 30 días se eliminan conservando hasta los 100 IDs más recientes por suscripción activa para evitar duplicados.
+- Eliminar una suscripción dentro de `/menu` borra al instante esa suscripción junto con todos sus registros de seguimiento asociados.
+- Expulsar o retirar Repostify de un servidor de Discord elimina de forma automática todos los ajustes del servidor, suscripciones y destinos de reenvío asociados a ese ID de servidor.
+- Eliminar un canal de Discord desactiva automáticamente las suscripciones conectadas a ese canal y borra los destinos de reenvío que apunten a él.
+- Las solicitudes manuales de eliminación verificadas se procesan en un plazo máximo de 30 días.
+
+## 8. Seguridad de los datos
+
+Todos los datos de configuración se guardan en una base de datos aislada que no es accesible para otros servidores ni usuarios de Discord. Repostify aplica comprobaciones estrictas de permisos en cada comando y solicitud de reenvío entre servidores, bloquea solicitudes salientes hacia direcciones de red privadas o locales y elimina cabeceras de autorización en redirecciones entre orígenes distintos. Aunque ningún servicio en línea puede garantizar una seguridad absoluta, adoptamos medidas técnicas razonables para proteger los identificadores y datos de configuración almacenados.
+
+## 9. Tus derechos de privacidad
+
+Según el lugar donde residas (incluidos el RGPD en el Espacio Económico Europeo y el Reino Unido, o la CCPA y CPRA en California), puedes tener derecho a solicitar acceso a los identificadores almacenados de tu cuenta o servidor, pedir la corrección de ajustes inexactos o solicitar la eliminación de tus datos almacenados.
+
+Los administradores de servidores pueden ver, editar o eliminar directamente la configuración y las suscripciones del servidor en cualquier momento mediante `/menu`, o activar el borrado automático completo de los datos del servidor retirando Repostify del servidor. Los usuarios individuales pueden dejar de usar el reenvío personal y revocar la autorización de la aplicación en cualquier momento desde los Ajustes de usuario de Discord en Aplicaciones autorizadas.
+
+## 10. Privacidad de menores
+
+Repostify no está destinada a personas por debajo de la edad mínima exigida para usar Discord según los Términos de servicio de Discord (al menos 13 años, o la edad superior de consentimiento digital exigida en tu país). No almacenamos conscientemente datos de menores por debajo de esa edad.
+
+## 11. Cambios en esta política
+
+Podemos actualizar esta Política de privacidad cuando cambien las funciones o los requisitos legales. La fecha de Última actualización en la parte superior de esta página refleja la revisión más reciente. Continuar usando Repostify tras una actualización implica que reconoces la política revisada.
+
+## 12. Contacto
+
+Si tienes preguntas sobre esta Política de privacidad o necesitas enviar una solicitud de acceso o eliminación de datos, comunícate a través del canal oficial de soporte o del contacto de desarrollador indicado en el perfil de la aplicación Repostify en Discord.
+
+Documento relacionado [Términos de servicio](/es/terms).

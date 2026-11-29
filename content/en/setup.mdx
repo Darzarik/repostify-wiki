@@ -1,0 +1,46 @@
+---
+title: Quick Start
+description: Step-by-step guide to adding Repostify to a Discord server, setting permissions, and connecting your first source.
+---
+
+# Quick Start
+
+Getting Repostify running takes about two minutes. You only need the **Manage Server** permission on the server where you want posts to appear.
+
+## Step 1. Invite the bot and check channel permissions
+
+Add Repostify to your server and open the permission overrides for the channel where posts will be published. If the channel is private or restricted to staff roles, add the Repostify role explicitly to that channel.
+
+The bot needs these permissions in each target channel.
+
+- `View Channels` so the bot can see the channel in the picker and post there.
+- `Send Messages` for regular text and announcement channels, plus `Send Messages in Threads` if you publish inside forum posts or threads.
+- `Embed Links` for card layout and link formatting.
+- `Attach Files` for uploading images, galleries, and media files directly when needed.
+- `Read Message History` if you forward Discord messages or sync edits.
+
+<div className="rp-note">
+  If you ever see a permission error when running a test post, check channel-level overrides first. A denied role override on `@everyone` or a private channel lock overrides server-wide bot permissions.
+</div>
+
+## Step 2. Configure defaults in `/menu`
+
+Run `/menu` in any channel where you can type. The menu opens as a private message visible only to you, so you can configure everything without cluttering public channels.
+
+Start in **Settings** and pick your preferred interface language and default channel. Setting a default channel saves time later because every new subscription and quick repost can inherit it automatically. You can still assign a completely different channel to any individual feed whenever you want.
+
+<MediaSlot
+  name="menu-panel"
+  alt="Opening /menu to configure language and default channel"
+  caption="Use /menu to set the server language, default channel, and connected feeds."
+/>
+
+## Step 3. Connect your first feed
+
+Click **Add Source** inside `/menu`, pick the platform, and paste the link or handle for the channel, creator, or RSS feed. Repostify validates the source immediately and creates a subscription card where you can fine-tune how posts look.
+
+Once the source is added, click **Send Test Post** inside its panel. Repostify fetches the latest public item from that source and publishes it to your selected channel right away. That lets you confirm permissions, layout, media rendering, and role mentions before waiting for the next real upload.
+
+## Why older posts do not flood your channel
+
+When you connect a brand-new feed, Repostify does not dump the entire history of that channel into Discord. It marks existing posts as seen and only forwards new posts published after you subscribed (with a short catch-up window after brief restarts so you do not miss anything). If a new post does not appear immediately, check that the source is public, that the subscription is not paused, and that your keyword or media filters did not intentionally skip that item.

@@ -1,0 +1,48 @@
+---
+title: Styling & Filters
+description: Customize card and no-frame layouts, brand colors, VIP webhooks, anti-ad detection, and keyword filters.
+---
+
+# Styling and Filters
+
+Every community has a different look. A news server usually prefers structured embed cards with timestamps and source buttons, while a media or art channel looks much cleaner without boxes around images. Repostify lets you set defaults for the whole server and override them per subscription or per `/repost` call.
+
+## Display modes
+
+Repostify offers two standard delivery styles available on all servers, plus two webhook styles for servers with VIP access.
+
+In **Card mode** (`card`), each post arrives as a structured Discord embed with a colored left accent bar, author header, formatted title and body text, image or gallery attachments, original timestamp, and an optional button linking back to the source.
+
+In **No-Frame mode** (`noframe`), Repostify posts clean text and media directly in chat without an embed frame. Links are wrapped so Discord does not spawn duplicate auto-preview cards underneath your post.
+
+<MediaSlot
+  name="card-vs-noframe"
+  alt="Side-by-side comparison of Card mode and No-Frame mode"
+  caption="Compare Card mode with an accent bar and source button against clean No-Frame output."
+/>
+
+Servers with VIP access can also enable **Webhook Card** (`webhook_card`) and **Webhook No-Frame** (`webhook_noframe`). In webhook modes, Repostify creates a managed webhook in the destination channel and publishes posts using the source channel's name and avatar so each feed feels native to its creator.
+
+## Colors and visible elements
+
+For card layouts, you can enter any custom 6-digit HEX color (such as `#5865F2` to match Repostify's brand blue) or keep `auto` so each platform uses its own recognizable accent color. You can independently toggle the author line, publication timestamp, and original link button on or off for any subscription.
+
+## Content filters
+
+Public channels often mix useful updates with promotional posts, retweets, or off-topic chatter. Inside any subscription panel in `/menu`, open the filter controls to decide what gets through.
+
+<MediaSlot
+  name="filters-panel"
+  alt="Subscription filter controls for anti-ad, reposts, media-only, and keywords"
+  caption="Combine anti-ad, repost, media-only, and keyword filters per subscription."
+/>
+
+- **Anti-Ad filter** detects common sponsored markers, promo tags, and affiliate link patterns and skips matching posts automatically.
+- **Skip Reposts** ignores retweets, forwards, and shared reposts so only original posts from the source reach your channel.
+- **Media Only** drops text-only updates and forwards only posts that include images, videos, or rich attachments.
+- **Allowlist keywords** requires a post to contain at least one of your specified words before it is published. This is useful when you only want patch notes or release posts from a noisy feed.
+- **Blocklist keywords** skips any post containing words or phrases you want to mute.
+
+## Safe role mentions
+
+You can assign a role mention to any subscription or `/repost` command so interested members get notified of new drops. To prevent accidental server-wide spam, Repostify blocks `@everyone` mentions and respects role permissions cleanly.

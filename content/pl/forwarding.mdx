@@ -1,0 +1,36 @@
+---
+title: Przekazywanie między serwerami
+description: Przekazuj wiadomości z dowolnego serwera Discord na własny serwer za pomocą menu kontekstowego i wyboru serwera docelowego.
+---
+
+# Przekazywanie między serwerami
+
+Czasami najciekawsze informacje pojawiają się na innym serwerze Discord, na którym nie możesz dodać własnych botów. Repostify rozwiązuje ten problem dzięki osobistej instalacji aplikacji na koncie (User Install), która pozwala kliknąć prawym przyciskiem dowolną wiadomość na dowolnym serwerze, a nawet w wiadomościach prywatnych, i wysłać ją prosto na własny serwer.
+
+## Jak działa konfiguracja
+
+Najpierw wskaż Repostify, gdzie mają trafiać przekazywane wiadomości na Twoim serwerze. Otwórz `/menu` na swoim serwerze, przejdź do sekcji **Przekazywanie Discord** i wybierz kanał docelowy. Powtórz ten krok na każdym zarządzanym serwerze, jeśli chcesz wybierać spośród kilku serwerów docelowych.
+
+Następnie zainstaluj aplikację Repostify na swoim osobistym koncie Discord (User Install). Po instalacji opcja w menu kontekstowym stanie się dostępna w całym Discordzie bez konieczności obecności bota na serwerze źródłowym.
+
+## Przekazywanie wiadomości
+
+Otwórz dowolny serwer lub wiadomość prywatną, kliknij prawym przyciskiem wiadomość, którą chcesz zapisać lub udostępnić, najedź na **Aplikacje** (**Apps**) i wybierz **Repostify Repost**.
+
+Dalszy przebieg zależy od liczby skonfigurowanych serwerów docelowych. Jeśli Repostify znajdzie tylko jeden serwer, na którym masz ustawiony kanał przekazywania i uprawnienia do publikacji, wiadomość zostanie wysłana od razu wraz z krótkim prywatnym potwierdzeniem. Jeśli masz dwa lub więcej skonfigurowanych serwerów, Repostify otworzy prywatną listę rozwijaną widoczną tylko dla Ciebie, abyś mógł wskazać właściwy serwer przed wysłaniem.
+
+<MediaSlot
+  name="cross-server-picker"
+  alt="Menu kontekstowe Aplikacje i prywatny wybór serwera docelowego"
+  caption="Gdy skonfigurowano kilka serwerów docelowych, Repostify przed wysłaniem wyświetla prywatne menu wyboru."
+/>
+
+## Bezpieczeństwo uprawnień i synchronizacja edycji
+
+Przed dostarczeniem każdej przekazywanej wiadomości Repostify sprawdza Twoje członkostwo oraz uprawnienia kanału na serwerze docelowym. Możesz przekazywać wiadomości wyłącznie na serwery, na których masz uprawnienia dostępu do kanału docelowego, a usunięcie bota z serwera automatycznie usuwa go z Twojej listy celów.
+
+Gdy wiadomość jest przekazywana z kanału aktywnie monitorowanego przez Repostify, późniejsze edycje wiadomości źródłowej mogą być synchronizowane z przekazaną kopią, dzięki czemu ogłoszenia pozostają aktualne.
+
+<div className="rp-note">
+  Ponieważ komendy ukośnikowe są ograniczone do instalacji serwerowych, dodanie Repostify na własne konto do przekazywania prawym przyciskiem nie zaśmieci `/menu` ani `/repost` na serwerach, gdzie bot nie jest zainstalowany.
+</div>

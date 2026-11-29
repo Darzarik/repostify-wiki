@@ -1,0 +1,45 @@
+---
+title: Commandes
+description: Guide complet de /menu, /repost, /help et du comportement des commandes slash sur les serveurs.
+---
+
+# Commandes
+
+Repostify garde volontairement une liste de commandes réduite afin que les administrateurs et les membres n'aient pas à retenir des dizaines de sous-commandes. Tout ce qui concerne les flux continus se trouve dans `/menu`, tandis que les reposts ponctuels passent par `/repost`.
+
+Les commandes slash sont enregistrées uniquement pour les installations sur serveur. Si vous installez Repostify sur votre compte Discord personnel pour le transfert inter-serveurs, `/menu`, `/repost` et `/help` n'apparaîtront pas sur les serveurs où le bot n'est pas installé.
+
+## `/menu`
+
+La commande `/menu` ouvre le tableau de bord complet du serveur sous forme de message éphémère visible uniquement par vous. Vous devez disposer de l'autorisation **Manage Server** pour l'ouvrir.
+
+Depuis ce tableau de bord, vous pouvez parcourir vos abonnements actifs (jusqu'à 5 par serveur par défaut), mettre en pause ou reprendre des flux sans perdre leurs réglages, modifier le salon de destination ou le rôle mentionné, personnaliser le format des publications, régler les filtres anti-pub et de mots-clés, configurer les cibles de transfert Discord et changer la langue du serveur parmi 11 langues.
+
+## `/repost`
+
+Utilisez `/repost` lorsque vous voulez envoyer une seule publication immédiatement sans créer d'abonnement permanent. Collez un lien issu de l'une des 14 plateformes prises en charge ou un lien direct vers un message Discord provenant d'un salon auquel le bot a accès.
+
+| Option | Obligatoire | Effet |
+| --- | --- | --- |
+| `url` | Oui | Lien vers une publication, vidéo, chaîne, version logicielle ou un message Discord |
+| `channel` | Non | Salon ou fil de destination (utilise le salon actuel si omis) |
+| `mode` | Non | Format de sortie (`card`, `noframe` ou les modes webhook VIP `webhook_card` et `webhook_noframe`) |
+| `color` | Non | Couleur HEX de la bordure de carte telle que `#5865F2`, ou `auto` pour reprendre la couleur de la plateforme |
+| `author` | Non | Afficher ou masquer l'en-tête d'auteur (`true` ou `false`) |
+| `timestamp` | Non | Afficher ou masquer la date de publication d'origine (`true` ou `false`) |
+| `link_button` | Non | Afficher ou masquer le bouton redirigeant vers la publication d'origine (`true` ou `false`) |
+| `mention_role` | Non | Mentionner un rôle précis avec la publication (`@everyone` n'est jamais autorisé) |
+
+<MediaSlot
+  name="repost-command"
+  alt="Exemple de la commande /repost publiant une carte formatée dans Discord"
+  caption="La commande /repost met en forme la publication et l'envoie directement dans le salon choisi."
+/>
+
+### Exemples pratiques d'utilisation de `/repost`
+
+Si vous voulez relayer une annonce dans un autre salon avec une carte soignée et une alerte de rôle, renseignez `url`, `channel` et `mention_role`. Si vous préférez partager une galerie photo ou un extrait vidéo sans cadre embed autour, réglez `mode` sur `noframe` et `link_button` sur `false`. Si vous laissez `color` vide ou défini sur `auto`, Repostify applique automatiquement la couleur d'accentuation propre à la plateforme source.
+
+## `/help`
+
+Affiche la version actuelle du bot, un aperçu synthétique des commandes disponibles et quelques conseils rapides pour démarrer. Tout membre autorisé à utiliser les commandes d'application dans un salon peut lancer `/help`.

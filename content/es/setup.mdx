@@ -1,0 +1,46 @@
+---
+title: Inicio rápido
+description: Guía paso a paso para añadir Repostify a un servidor de Discord, ajustar permisos y conectar tu primera fuente.
+---
+
+# Inicio rápido
+
+Poner en marcha Repostify lleva unos dos minutos. Solo necesitas el permiso **Manage Server** en el servidor donde quieres que aparezcan las publicaciones.
+
+## Paso 1. Invita al bot y revisa los permisos del canal
+
+Añade Repostify a tu servidor y abre los ajustes de permisos del canal donde se publicarán las novedades. Si el canal es privado o está restringido a roles del equipo, añade el rol de Repostify de forma explícita a ese canal.
+
+El bot necesita estos permisos en cada canal de destino.
+
+- `View Channels` para ver el canal en el selector y poder publicar en él.
+- `Send Messages` para canales normales de texto y anuncios, además de `Send Messages in Threads` si publicas dentro de foros o hilos.
+- `Embed Links` para el diseño en tarjeta y el formato de enlaces.
+- `Attach Files` para subir imágenes, galerías y archivos multimedia directamente cuando hace falta.
+- `Read Message History` si reenvías mensajes de Discord o sincronizas ediciones.
+
+<div className="rp-note">
+  Si alguna vez ves un error de permisos al enviar una publicación de prueba, revisa primero los permisos específicos del canal. Una denegación en `@everyone` o el bloqueo de un canal privado prevalece sobre los permisos globales del bot en el servidor.
+</div>
+
+## Paso 2. Configura las opciones base en `/menu`
+
+Ejecuta `/menu` en cualquier canal donde puedas escribir. El menú se abre como un mensaje privado que solo ves tú, así que puedes configurar todo sin ensuciar los canales públicos.
+
+Empieza en **Ajustes** y elige el idioma de la interfaz y el canal predeterminado. Definir un canal predeterminado te ahorra tiempo después, ya que cada suscripción nueva y cada repost rápido pueden heredarlo automáticamente. Siempre podrás asignar un canal distinto a cualquier feed individual cuando lo necesites.
+
+<MediaSlot
+  name="menu-panel"
+  alt="Apertura de /menu para configurar el idioma y el canal predeterminado"
+  caption="Usa /menu para elegir el idioma del servidor, el canal predeterminado y los feeds conectados."
+/>
+
+## Paso 3. Conecta tu primer feed
+
+Haz clic en **Añadir fuente** dentro de `/menu`, elige la plataforma y pega el enlace o identificador del canal, creador o feed RSS. Repostify valida la fuente al instante y crea una ficha de suscripción donde puedes ajustar al detalle cómo se verán las publicaciones.
+
+Una vez añadida la fuente, haz clic en **Enviar prueba** dentro de su panel. Repostify obtiene la publicación pública más reciente de esa fuente y la envía de inmediato al canal elegido. Así confirmas permisos, diseño, carga de archivos multimedia y menciones de roles sin tener que esperar al siguiente contenido nuevo.
+
+## Por qué las publicaciones antiguas no inundan tu canal
+
+Al conectar un feed por primera vez, Repostify no vuelca todo el historial del canal en Discord. Marca las publicaciones existentes como ya vistas y solo reenvía el contenido nuevo publicado después de suscribirte (con una breve ventana de recuperación tras reinicios cortos para que no se pierda nada). Si una publicación nueva no aparece enseguida, comprueba que la fuente sea pública, que la suscripción no esté en pausa y que tus filtros de palabras clave o de contenido multimedia no la hayan omitido a propósito.

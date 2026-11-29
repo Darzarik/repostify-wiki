@@ -1,0 +1,43 @@
+---
+title: Plateformes
+description: Présentation détaillée des 14 plateformes prises en charge par Repostify, des formats d'URL acceptés et du fonctionnement des vérifications.
+---
+
+# Plateformes prises en charge
+
+Repostify reconnaît automatiquement la plateforme source dès que vous collez un lien ou un identifiant. Vous n'avez ni intégration séparée à installer ni clé API privée à fournir pour les flux publics.
+
+## Réseaux sociaux et messageries
+
+| Plateforme | Contenu livré | Formats d'entrée acceptés |
+| --- | --- | --- |
+| **Telegram** | Publications de chaîne, légendes, images, galeries et aperçus vidéo | Lien de chaîne publique, `@handle` ou lien direct de publication |
+| **VK** | Publications de mur de communauté, texte, photos et pièces jointes multimédias | Lien de communauté, lien de profil ou lien direct de publication |
+| **X (Twitter)** | Publications originales, fils, images et reposts facultatifs | Lien de profil ou lien direct de publication |
+| **Bluesky** | Publications publiques, images et liens joints | Lien de profil ou lien direct de publication |
+| **Reddit** | Nouvelles publications de subreddit, images et liens de discussion | Lien de subreddit, `r/subreddit` ou lien direct de publication |
+| **Instagram** | Publications de profil public, carrousels photo et Reels | Lien de profil public, lien de publication ou lien de Reel |
+| **TikTok** | Nouvelles vidéos publiques et descriptions | Lien de profil ou lien direct de vidéo |
+
+## Vidéo, streaming et créateurs
+
+| Plateforme | Contenu livré | Formats d'entrée acceptés |
+| --- | --- | --- |
+| **YouTube** | Nouvelles vidéos et Shorts avec miniatures | Lien de chaîne `@handle`, lien d'ID de chaîne, lien de vidéo ou lien Shorts |
+| **Twitch** | Alertes de début de live et nouvelles VOD publiées | Lien de chaîne |
+| **Kick** | Alertes de début de live et nouvelles VOD publiées | Lien de chaîne |
+| **Boosty** | Publications publiques de créateurs et aperçus | Lien de page créateur |
+
+## Développeurs, Discord et flux ouverts
+
+| Plateforme | Contenu livré | Formats d'entrée acceptés |
+| --- | --- | --- |
+| **GitHub Releases** | Nouvelles versions taguées et résumés de notes de version | Lien de dépôt public |
+| **Discord** | Messages, embeds, pièces jointes et mises à jour après édition depuis des salons autorisés | ID de salon ou lien direct de message Discord |
+| **RSS / Atom** | Articles, podcasts, journaux de modifications et billets de blog issus de tout flux standard | Toute URL de flux RSS ou Atom public |
+
+## Fréquence de vérification, déduplication et limites
+
+Repostify consulte les flux actifs selon un calendrier équilibré afin que les nouveautés arrivent rapidement sans déclencher les limites de requêtes des plateformes tierces. Chaque abonnement conserve les identifiants des publications déjà traitées pour garantir qu'un même élément ne soit jamais publié deux fois, même après un redémarrage ou un rafraîchissement du flux.
+
+Pour garder vos salons lisibles et éviter une avalanche après une série soudaine de publications sur une source, Repostify plafonne le nombre d'éléments envoyés au cours d'un même cycle de vérification et applique un court délai entre deux livraisons dans le même salon. Les chaînes privées ou payantes nécessitant des identifiants de connexion ne peuvent pas être relevées automatiquement.

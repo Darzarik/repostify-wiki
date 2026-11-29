@@ -1,0 +1,36 @@
+---
+title: Serverübergreifende Weiterleitung
+description: Leite Nachrichten von jedem beliebigen Discord-Server über das Rechtsklick-Kontextmenü und die Mehrfach-Serverauswahl an deinen eigenen Server weiter.
+---
+
+# Serverübergreifende Weiterleitung
+
+Manchmal erscheinen die besten Updates auf einem anderen Discord-Server, auf dem du keine Bots hinzufügen kannst. Repostify löst dieses Problem mit einer persönlichen Nutzer-Installation, mit der du auf jedem Server und sogar in Direktnachrichten per Rechtsklick jede Nachricht direkt an deinen eigenen Server weiterleiten kannst.
+
+## So funktioniert die Einrichtung
+
+Teile Repostify zuerst mit, wo weitergeleitete Nachrichten auf deinem eigenen Server landen sollen. Öffne `/menu` auf deinem Server, gehe zum Bereich **Discord-Weiterleitung** und wähle deinen Zielkanal aus. Wiederhole diesen Schritt auf jedem Server, den du verwaltest, wenn du zwischen mehreren Zielen wählen möchtest.
+
+Installiere anschließend die Repostify-Anwendung auf deinem persönlichen Discord-Konto (Nutzer-Installation). Sobald sie installiert ist, steht die Rechtsklick-Aktion überall in Discord zur Verfügung, ohne dass der Bot auf dem Quellserver vorhanden sein muss.
+
+## Eine Nachricht weiterleiten
+
+Öffne einen beliebigen Server oder eine Direktnachricht, klicke mit der rechten Maustaste auf die Nachricht, die du speichern oder teilen möchtest, fahre über **Apps** und klicke auf **Repostify Repost**.
+
+Was als Nächstes passiert, hängt davon ab, wie viele Zielserver du eingerichtet hast. Findet Repostify nur einen Server, auf dem du einen Weiterleitungskanal eingerichtet und Schreibrechte hast, wird die Nachricht sofort mit einer kurzen privaten Bestätigung weitergeleitet. Wenn du zwei oder mehr Server konfiguriert hast, öffnet Repostify ein privates Auswahlmenü, das nur für dich sichtbar ist, damit du vor dem Senden genau den richtigen Zielserver auswählen kannst.
+
+<MediaSlot
+  name="cross-server-picker"
+  alt="Rechtsklick-Menü Apps und private Mehrfach-Serverauswahl"
+  caption="Sind mehrere Zielserver konfiguriert, zeigt Repostify vor der Weiterleitung eine private Auswahl an."
+/>
+
+## Berechtigungssicherheit und Synchronisierung von Bearbeitungen
+
+Repostify prüft deine Mitgliedschaft und deine Kanalberechtigungen auf dem Zielserver, bevor eine weitergeleitete Nachricht zugestellt wird. Du kannst nur auf Server weiterleiten, auf denen du ein berechtigtes Mitglied mit Zugriff auf den Zielkanal bist. Wird der Bot von einem Server entfernt, verschwindet dieser Server automatisch aus deiner Zielliste.
+
+Wenn eine Nachricht aus einem Kanal weitergeleitet wird, den Repostify aktiv überwacht, können spätere Bearbeitungen an der Originalnachricht ebenfalls auf die weitergeleitete Kopie übertragen werden, damit Ankündigungen aktuell bleiben.
+
+<div className="rp-note">
+  Da Slash-Befehle auf Server-Installationen beschränkt sind, sorgt die Installation von Repostify auf deinem Konto für die Rechtsklick-Weiterleitung nicht dafür, dass `/menu` oder `/repost` auf Servern ohne den Bot auftauchen.
+</div>

@@ -1,0 +1,43 @@
+---
+title: Platformy
+description: Pełne zestawienie wszystkich 14 platform obsługiwanych przez Repostify, akceptowanych formatów linków oraz zasad odpytywania.
+---
+
+# Obsługiwane platformy
+
+Repostify automatycznie rozpoznaje platformę źródłową po wklejeniu linku lub nazwy konta. Nie musisz instalować dodatkowych integracji ani podawać prywatnych kluczy API dla publicznych źródeł.
+
+## Media społecznościowe i komunikatory
+
+| Platforma | Co jest dostarczane | Akceptowane formaty wejścia |
+| --- | --- | --- |
+| **Telegram** | Wpisy z kanałów, podpisy, obrazy, galerie i podglądy wideo | Link do publicznego kanału, `@handle` lub bezpośredni link do wpisu |
+| **VK** | Wpisy na tablicy społeczności, tekst, zdjęcia i załączniki multimedialne | Link do społeczności, profilu lub bezpośredni link do wpisu |
+| **X (Twitter)** | Oryginalne wpisy, wątki, obrazy oraz opcjonalnie reposty | Link do profilu lub bezpośredni link do wpisu |
+| **Bluesky** | Publiczne wpisy, obrazy i załączniki z linkami | Link do profilu lub bezpośredni link do wpisu |
+| **Reddit** | Nowe wątki z subreddita, obrazy i linki do dyskusji | Link do subreddita, `r/subreddit` lub bezpośredni link do wpisu |
+| **Instagram** | Wpisy z publicznego profilu, karuzele zdjęć i rolki Reels | Link do publicznego profilu, posta lub rolki Reel |
+| **TikTok** | Nowe publiczne filmy wraz z opisami | Link do profilu lub bezpośredni link do filmu |
+
+## Wideo, streaming i twórcy
+
+| Platforma | Co jest dostarczane | Akceptowane formaty wejścia |
+| --- | --- | --- |
+| **YouTube** | Nowe filmy i Shorts z miniaturami | Link do kanału z `@handle`, link z ID kanału, link do filmu lub Shorts |
+| **Twitch** | Powiadomienia o starcie transmisji i nowe nagrania VOD | Link do kanału |
+| **Kick** | Powiadomienia o starcie transmisji i nowe nagrania VOD | Link do kanału |
+| **Boosty** | Publiczne wpisy twórców i podglądy | Link do strony twórcy |
+
+## Programiści, Discord i otwarte kanały
+
+| Platforma | Co jest dostarczane | Akceptowane formaty wejścia |
+| --- | --- | --- |
+| **GitHub Releases** | Nowe wydania z tagiem i podsumowania zmian | Link do publicznego repozytorium |
+| **Discord** | Wiadomości, embedy, załączniki i aktualizacje po edycji z autoryzowanych kanałów | ID kanału lub bezpośredni link do wiadomości Discord |
+| **RSS / Atom** | Artykuły, podcasty, listy zmian i wpisy blogowe z dowolnego standardowego źródła | Dowolny publiczny adres RSS lub Atom |
+
+## Odpytywanie, usuwanie duplikatów i limity
+
+Repostify sprawdza aktywne źródła według wyważonego harmonogramu, dzięki czemu aktualizacje pojawiają się szybko i bez przekraczania limitów zewnętrznych serwisów. Każda subskrypcja śledzi identyfikatory zobaczonych wpisów, co gwarantuje, że ten sam materiał nigdy nie zostanie opublikowany dwukrotnie, nawet po restarcie lub odświeżeniu kanału.
+
+Aby kanały pozostały przejrzyste i nie zostały zalane po nagłej serii wpisów u źródła, Repostify ogranicza liczbę publikacji w jednym cyklu sprawdzania i stosuje krótką przerwę między wysyłkami na ten sam kanał. Prywatne lub płatne kanały wymagające logowania nie mogą być odpytywane automatycznie.

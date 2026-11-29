@@ -1,0 +1,57 @@
+---
+title: Repostify
+description: Documentation for Repostify, a Discord bot for automated feeds, instant reposts, and cross-server message forwarding.
+---
+
+<div className="rp-hero">
+  <div className="rp-badge">Discord Application</div>
+  <h1 className="rp-hero-title">Repostify <span>Docs</span></h1>
+  <p className="rp-hero-desc">
+    Bring updates from Telegram, YouTube, VK, Twitch, X, RSS, and other Discord servers straight into your channels without juggling separate bots or messy link embeds.
+  </p>
+  <div className="rp-actions">
+    <a className="rp-btn-primary" href="./setup/">Quick Start</a>
+    <a className="rp-btn-secondary" href="./commands/">Command Guide</a>
+  </div>
+</div>
+
+## How Repostify works
+
+Most servers end up running three or four separate bots just to follow a YouTube channel, mirror Telegram news, announce Twitch streams, and copy updates from another Discord server. Repostify handles all of those feeds in one place and lets you configure everything inside Discord through `/menu`.
+
+When you connect a source, Repostify checks it on a steady schedule, filters out ads, reposts, or off-topic posts according to your rules, and posts new updates into the channel you picked. You can keep the default embed card with a matching accent bar, switch to a clean frame-free layout with media and suppressed link previews, or use custom webhook profiles on VIP servers.
+
+Beyond automated feeds, Repostify also works on demand. Run `/repost` whenever you want to drop a single link into a channel with clean formatting, or install the app on your Discord account to right-click any message on any server and send it directly to your own community.
+
+<MediaSlot
+  name="menu-panel"
+  alt="Repostify interactive /menu control panel in Discord"
+  caption="All server settings, subscriptions, and filters are managed directly in Discord via /menu."
+/>
+
+## Built for low noise and privacy
+
+Repostify runs without Discord privileged Gateway intents by default. It does not read general server chat, log member lists, or store copies of old conversations. Slash commands stay restricted to servers where the bot is actually installed, so installing the personal app for cross-server forwarding will never clutter command menus on other servers.
+
+The interface is fully localized in 11 languages, including English (US and UK), Russian, Ukrainian, Spanish, Portuguese (Brazil), German, French, Turkish, Polish, and Japanese. Every server can pick its own default language inside `/menu`.
+
+## Where to go next
+
+<div className="rp-grid">
+  <a className="rp-card" href="./setup/">
+    <div className="rp-card-title"><span className="rp-card-dot" />Quick Start</div>
+    <p className="rp-card-text">Invite the bot, verify channel permissions, connect your first feed, and run a test post.</p>
+  </a>
+  <a className="rp-card" href="./commands/">
+    <div className="rp-card-title"><span className="rp-card-dot" />Commands</div>
+    <p className="rp-card-text">Full walkthrough of /menu, /repost options with examples, and /help.</p>
+  </a>
+  <a className="rp-card" href="./forwarding/">
+    <div className="rp-card-title"><span className="rp-card-dot" />Cross-Server Forwarding</div>
+    <p className="rp-card-text">Right-click messages on any server, manage multiple destination servers, and sync edits.</p>
+  </a>
+  <a className="rp-card" href="./customization/">
+    <div className="rp-card-title"><span className="rp-card-dot" />Styling and Filters</div>
+    <p className="rp-card-text">Choose card or no-frame layouts, set custom HEX colors, and block ads or spam keywords.</p>
+  </a>
+</div>

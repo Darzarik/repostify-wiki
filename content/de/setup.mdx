@@ -1,0 +1,46 @@
+---
+title: Schnellstart
+description: Schritt-für-Schritt-Anleitung zum Hinzufügen von Repostify auf einem Discord-Server, zum Einrichten der Berechtigungen und zum Verbinden der ersten Quelle.
+---
+
+# Schnellstart
+
+Die Einrichtung von Repostify dauert ungefähr zwei Minuten. Du brauchst lediglich die Berechtigung **Manage Server** auf dem Server, auf dem Beiträge veröffentlicht werden sollen.
+
+## Schritt 1. Bot einladen und Kanalberechtigungen prüfen
+
+Füge Repostify deinem Server hinzu und öffne die Berechtigungsüberschreibungen des Kanals, in dem die Beiträge erscheinen sollen. Wenn der Kanal privat ist oder auf bestimmte Teamrollen beschränkt wurde, füge die Repostify-Rolle ausdrücklich zu diesem Kanal hinzu.
+
+Der Bot benötigt in jedem Zielkanal die folgenden Berechtigungen.
+
+- `View Channels`, damit der Bot den Kanal in der Auswahl sieht und dort posten kann.
+- `Send Messages` für reguläre Text- und Ankündigungskanäle sowie `Send Messages in Threads`, wenn Beiträge in Forenbeiträgen oder Threads veröffentlicht werden sollen.
+- `Embed Links` für das Kartenlayout und saubere Link-Formatierung.
+- `Attach Files`, um Bilder, Galerien und Mediendateien bei Bedarf direkt hochzuladen.
+- `Read Message History`, wenn du Discord-Nachrichten weiterleitest oder Bearbeitungen synchronisierst.
+
+<div className="rp-note">
+  Falls bei einem Testbeitrag eine Berechtigungsfehlermeldung erscheint, prüfe zuerst die Überschreibungen auf Kanalebene. Eine verweigerte Rollenberechtigung für `@everyone` oder eine private Kanalsperre überschreibt die serverweiten Bot-Berechtigungen.
+</div>
+
+## Schritt 2. Standardwerte in `/menu` festlegen
+
+Führe `/menu` in einem beliebigen Kanal aus, in dem du schreiben darfst. Das Menü öffnet sich als private Nachricht, die nur für dich sichtbar ist, sodass du alles einrichten kannst, ohne öffentliche Kanäle zu stören.
+
+Beginne unter **Einstellungen** und wähle deine gewünschte Oberflächensprache sowie einen Standardkanal. Ein Standardkanal spart später Zeit, da jedes neue Abonnement und jeder schnelle Repost ihn automatisch übernehmen kann. Für jeden einzelnen Feed kannst du trotzdem jederzeit einen völlig anderen Kanal festlegen.
+
+<MediaSlot
+  name="menu-panel"
+  alt="Öffnen von /menu zum Einstellen von Sprache und Standardkanal"
+  caption="Mit /menu legst du Serversprache, Standardkanal und verbundene Feeds fest."
+/>
+
+## Schritt 3. Deinen ersten Feed verbinden
+
+Klicke in `/menu` auf **Quelle hinzufügen**, wähle die Plattform aus und füge den Link oder das Handle des Kanals, Creators oder RSS-Feeds ein. Repostify prüft die Quelle sofort und erstellt eine Abonnement-Karte, auf der du das Aussehen der Beiträge im Detail anpassen kannst.
+
+Sobald die Quelle hinzugefügt ist, klicke im zugehörigen Panel auf **Testbeitrag senden**. Repostify ruft sofort den neuesten öffentlichen Eintrag dieser Quelle ab und veröffentlicht ihn im ausgewählten Kanal. So kannst du Berechtigungen, Layout, Mediendarstellung und Rollenerwähnungen direkt testen, ohne auf den nächsten regulären Upload warten zu müssen.
+
+## Warum ältere Beiträge deinen Kanal nicht überfluten
+
+Wenn du einen neuen Feed verbindest, flutet Repostify Discord nicht mit dem gesamten Verlauf dieses Kanals. Bereits vorhandene Beiträge werden als gesehen markiert, sodass nur neue Einträge weitergeleitet werden, die nach dem Abonnieren erscheinen (mit einem kurzen Nachholfenster nach kurzen Neustarts, damit nichts verloren geht). Falls ein neuer Beitrag nicht sofort erscheint, prüfe, ob die Quelle öffentlich ist, ob das Abonnement pausiert wurde und ob deine Schlüsselwort- oder Medienfilter den Beitrag absichtlich übersprungen haben.

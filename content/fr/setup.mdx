@@ -1,0 +1,46 @@
+---
+title: Démarrage rapide
+description: Guide étape par étape pour ajouter Repostify sur un serveur Discord, régler les autorisations et connecter votre première source.
+---
+
+# Démarrage rapide
+
+Mettre Repostify en route prend environ deux minutes. Il vous suffit de disposer de l'autorisation **Manage Server** sur le serveur où les publications doivent apparaître.
+
+## Étape 1. Inviter le bot et vérifier les autorisations du salon
+
+Ajoutez Repostify à votre serveur et ouvrez les autorisations spécifiques du salon où les publications seront envoyées. Si le salon est privé ou réservé à l'équipe, ajoutez explicitement le rôle Repostify à ce salon.
+
+Le bot a besoin des autorisations suivantes dans chaque salon cible.
+
+- `View Channels` afin que le bot voie le salon dans la liste et puisse y publier.
+- `Send Messages` pour les salons textuels et d'annonces classiques, ainsi que `Send Messages in Threads` si vous publiez dans des forums ou des fils de discussion.
+- `Embed Links` pour l'affichage en carte et la mise en forme des liens.
+- `Attach Files` pour envoyer directement des images, des galeries et des fichiers multimédias lorsque nécessaire.
+- `Read Message History` si vous transférez des messages Discord ou synchronisez leurs modifications.
+
+<div className="rp-note">
+  Si vous voyez une erreur d'autorisation lors d'un envoi de test, vérifiez d'abord les remplacements au niveau du salon. Une autorisation refusée sur `@everyone` ou un verrouillage de salon privé prime sur les autorisations globales du bot.
+</div>
+
+## Étape 2. Configurer les réglages par défaut dans `/menu`
+
+Exécutez `/menu` dans n'importe quel salon où vous pouvez écrire. Le menu s'ouvre sous forme de message privé visible uniquement par vous, afin de tout configurer sans perturber les salons publics.
+
+Commencez par **Paramètres** et sélectionnez la langue de l'interface ainsi que votre salon par défaut. Définir un salon par défaut fait gagner du temps par la suite, car chaque nouvel abonnement et chaque repost rapide peut en hériter automatiquement. Vous pouvez malgré tout attribuer un tout autre salon à n'importe quel flux individuel quand vous le souhaitez.
+
+<MediaSlot
+  name="menu-panel"
+  alt="Ouverture de /menu pour configurer la langue et le salon par défaut"
+  caption="Utilisez /menu pour choisir la langue du serveur, le salon par défaut et les flux connectés."
+/>
+
+## Étape 3. Connecter votre premier flux
+
+Cliquez sur **Ajouter une source** dans `/menu`, choisissez la plateforme et collez le lien ou l'identifiant de la chaîne, du créateur ou du flux RSS. Repostify vérifie la source immédiatement et crée une fiche d'abonnement dans laquelle vous pouvez ajuster l'apparence des publications.
+
+Une fois la source ajoutée, cliquez sur **Envoyer un test** dans son panneau. Repostify récupère aussitôt la dernière publication publique de cette source et la publie dans le salon sélectionné. Vous pouvez ainsi vérifier les autorisations, la mise en page, le rendu des médias et les mentions de rôles sans attendre la prochaine publication réelle.
+
+## Pourquoi les anciens messages n'inondent pas votre salon
+
+Lorsque vous connectez un tout nouveau flux, Repostify ne déverse pas l'historique complet de la chaîne dans Discord. Il marque les publications existantes comme déjà vues et ne relaie que les nouvelles publications parues après votre abonnement (avec une courte fenêtre de rattrapage après de brefs redémarrages afin de ne rien manquer). Si une nouvelle publication n'apparaît pas immédiatement, vérifiez que la source est bien publique, que l'abonnement n'est pas en pause et que vos filtres de mots-clés ou de médias ne l'ont pas écartée volontairement.

@@ -1,0 +1,102 @@
+---
+title: Privacy Policy
+description: Privacy Policy for the Repostify Discord application.
+---
+
+# Privacy Policy
+
+<div className="rp-legal-meta">
+  <div><strong>Effective Date</strong> November 28, 2026</div>
+  <div><strong>Last Updated</strong> November 29, 2026</div>
+  <div><strong>Applies To</strong> Repostify Discord Application</div>
+</div>
+
+This Privacy Policy explains what information the Repostify Discord application ("Repostify", "the Service", "we", "our") collects, how that information is used and protected, how long it is kept, and what rights you have regarding your data.
+
+By adding Repostify to a Discord server, installing it on your Discord account, or using any of its commands or context menus, you acknowledge the data practices described in this policy.
+
+## 1. Core privacy approach
+
+Repostify is built to operate with minimal data access. By default, the application does not request Discord privileged Gateway intents (`Presence Intent`, `Server Members Intent`, and `Message Content Intent` remain disabled). We store only the technical Discord identifiers and configuration parameters required to deliver posts to channels you explicitly select.
+
+## 2. Information we collect and store
+
+| Category | Data stored | Purpose |
+| --- | --- | --- |
+| **Server configuration** | Discord Server ID, selected interface language, default target Channel ID, optional bridge Channel ID, default formatting and filter settings, update timestamp | Remember how administrators configured Repostify on their server |
+| **Feed subscriptions** | Discord Server ID, target Channel ID, optional mention Role ID, platform type, public source URL or handle, display preferences, filter keywords and flags, delivery status counters, and bot-created webhook credentials when webhook mode is enabled | Poll configured public sources and post new items with chosen formatting and filters |
+| **Personal forwarding targets** | Discord User ID, chosen target Server IDs and Channel IDs, preferred display format, interface language | Deliver manual reposts and show your configured servers in the cross-server picker |
+| **Duplicate and edit tracking** | Source post IDs, target Channel IDs, forwarded Discord Message IDs, timestamps | Prevent posting duplicates and update forwarded Discord messages when edited |
+
+We do not create archives of server chat logs, direct messages, full post text, or downloaded media files in our database.
+
+## 3. Temporary in-memory processing
+
+Some actions require short-lived processing in volatile memory without writing content to permanent storage.
+
+- When you run `/menu`, `/repost`, `/help`, or the message repost context menu, Discord sends interaction metadata (User ID, Server ID, Channel ID, locale, and selected command options or target message) so Repostify can verify permissions and fulfill your request.
+- When you forward a Discord message, its text, embeds, and attachment links are held in memory only long enough to send the repost (or up to 5 minutes while you pick a destination server), after which they are discarded.
+- Public posts fetched from external platforms are processed in memory for filtering and formatting before delivery.
+
+## 4. Information we never collect
+
+Repostify does not collect, request, or store any of the following data.
+
+- Full chat history from Discord servers or private Direct Messages
+- Server member lists, user online presence, game activity, or voice channel activity
+- Discord account passwords, user authorization tokens, or billing and payment information
+- Browser tracking cookies, advertising identifiers, or cross-service behavioral profiles
+
+## 5. How we use information
+
+We process collected and temporary information strictly for the following purposes.
+
+1. Check public feeds configured by server administrators and post updates to selected channels.
+2. Apply user-configured formatting, role mentions, and content filters.
+3. Verify Discord server membership and channel permissions before forwarding any message across channels or servers.
+4. Prevent duplicate posts, enforce cooldowns and rate limits, and synchronize edits on forwarded Discord messages.
+5. Maintain reliability, diagnose technical errors, and block abuse such as unauthorized channel access or invalid URL targets.
+
+We never sell, rent, or trade Discord user or server data. We never use Discord user data or message content to train artificial intelligence or machine learning models.
+
+## 6. Third-party services and data sharing
+
+To perform its functions, Repostify exchanges data only with services directly involved in delivering posts.
+
+- **Discord API** receives and delivers commands, permission checks, webhook actions, and formatted posts under Discord's own Privacy Policy.
+- **External content platforms** receive standard outbound requests to read public channels, profiles, or feeds configured by server administrators (Telegram, VK, YouTube, X, Bluesky, Reddit, Twitch, Kick, TikTok, Instagram, GitHub, Boosty, and RSS or Atom feeds).
+- **Public feed and media compatibility services** may be queried when an external platform restricts direct access. Only the public feed URL or public media URL is sent in such requests. Discord User IDs, Server IDs, and private Discord messages are never shared with external content platforms or feed services.
+
+## 7. Data retention and automatic deletion
+
+We keep configuration and tracking records only for as long as they are needed for active bot features.
+
+- Forwarded message tracking records older than 30 days are purged automatically on a recurring schedule. Seen post IDs older than 30 days are purged while retaining up to the 100 most recent post IDs per active subscription to prevent reposting.
+- Deleting a subscription inside `/menu` immediately removes that subscription along with all associated tracking records.
+- Removing or kicking Repostify from a Discord server automatically deletes all stored server settings, subscriptions, and forwarding targets associated with that Server ID.
+- Deleting a Discord channel automatically disables subscriptions connected to that channel and removes stored forwarding targets pointing to it.
+- Verified manual deletion requests are processed within 30 days.
+
+## 8. Data security
+
+All configuration data is stored in an isolated database that is not accessible to other Discord servers or users. Repostify enforces strict permission checks on every command and cross-server forwarding request, restricts outbound requests against private or local network addresses, and strips authorization headers on cross-origin redirects. While no online service can guarantee absolute security, we take reasonable technical measures to protect stored identifiers and configuration data.
+
+## 9. Your privacy rights
+
+Depending on where you live (including under the GDPR in the European Economic Area and UK, or the CCPA and CPRA in California), you may have the right to request access to the identifiers stored for your account or server, request correction of inaccurate settings, or request deletion of your stored data.
+
+Server administrators can directly view, edit, or delete server settings and subscriptions at any time via `/menu`, or trigger complete automatic server data removal by removing Repostify from the server. Individual users can stop using personal forwarding and deauthorize the application at any time in Discord User Settings under Authorized Apps.
+
+## 10. Children's privacy
+
+Repostify is not intended for anyone below the minimum age required to use Discord under Discord's Terms of Service (at least 13 years old, or the higher age of digital consent required in your country). We do not knowingly store data belonging to children below that age.
+
+## 11. Changes to this policy
+
+We may update this Privacy Policy when features or legal requirements change. The Last Updated date at the top of this page reflects the most recent revision. Continued use of Repostify after an update means you acknowledge the revised policy.
+
+## 12. Contact
+
+If you have questions about this Privacy Policy or need to submit a data access or deletion request, please reach out through the official support channel or developer contact listed on the Repostify Discord application profile.
+
+Related document [Terms of Service](/en/terms).

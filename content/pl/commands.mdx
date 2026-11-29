@@ -1,0 +1,45 @@
+---
+title: Komendy
+description: Kompletny przewodnik po /menu, /repost, /help oraz zachowaniu komend ukośnikowych na serwerach.
+---
+
+# Komendy
+
+Lista komend Repostify jest celowo krótka, aby administratorzy i członkowie serwera nie musieli zapamiętywać dziesiątek podkomend. Całe zarządzanie stałymi źródłami odbywa się w `/menu`, natomiast jednorazowe reposty obsługuje `/repost`.
+
+Komendy ukośnikowe są rejestrowane wyłącznie dla instalacji serwerowych. Jeśli zainstalujesz Repostify na swoim osobistym koncie Discord do przekazywania wiadomości między serwerami, `/menu`, `/repost` i `/help` nie pojawią się na serwerach, na których bot nie został dodany.
+
+## `/menu`
+
+Uruchomienie `/menu` otwiera pełny panel zarządzania serwerem jako wiadomość efemeryczną widoczną tylko dla Ciebie. Aby go otworzyć, potrzebujesz uprawnienia **Manage Server**.
+
+W panelu możesz przeglądać aktywne subskrypcje (domyślnie do 5 na serwer), wstrzymywać i wznawiać pojedyncze źródła bez utraty ustawień, zmieniać kanał docelowy lub rolę do wzmianki, dostosowywać formatowanie postów, edytować filtry antyreklamowe i słowa kluczowe, konfigurować cele przekazywania z Discorda oraz przełączać język serwera spośród 11 wersji językowych.
+
+## `/repost`
+
+Użyj `/repost`, gdy chcesz od razu opublikować pojedynczy wpis bez tworzenia stałej subskrypcji. Wklej link z dowolnej z 14 obsługiwanych platform albo bezpośredni link do wiadomości Discord z kanału, do którego bot ma dostęp.
+
+| Opcja | Wymagana | Do czego służy |
+| --- | --- | --- |
+| `url` | Tak | Link do posta, filmu, kanału, wydania lub wiadomości Discord |
+| `channel` | Nie | Kanał docelowy lub wątek (pominięcie oznacza bieżący kanał) |
+| `mode` | Nie | Format wyświetlania (`card`, `noframe` albo tryby webhooków VIP `webhook_card` i `webhook_noframe`) |
+| `color` | Nie | Kolor HEX paska karty, na przykład `#5865F2`, lub `auto`, aby dopasować kolor platformy |
+| `author` | Nie | Włączenie lub ukrycie nagłówka autora (`true` albo `false`) |
+| `timestamp` | Nie | Włączenie lub ukrycie oryginalnej daty publikacji (`true` albo `false`) |
+| `link_button` | Nie | Włączenie lub ukrycie przycisku z linkiem do oryginału (`true` albo `false`) |
+| `mention_role` | Nie | Wzmianka wybranej roli przy poście (`@everyone` jest zawsze zablokowane) |
+
+<MediaSlot
+  name="repost-command"
+  alt="Przykład komendy /repost dostarczającej sformatowaną kartę na Discordzie"
+  caption="Uruchomienie /repost formatuje wpis i dostarcza go bezpośrednio na wybrany kanał."
+/>
+
+### Praktyczne zastosowania `/repost`
+
+Jeśli chcesz przekazać ogłoszenie na inny kanał w czystej karcie wraz z powiadomieniem dla roli, podaj `url`, `channel` oraz `mention_role`. Jeśli wolisz udostępnić galerię zdjęć lub klip wideo bez ramki embed wokół nich, ustaw `mode` na `noframe` i `link_button` na `false`. Gdy pominiesz `color` lub ustawisz `auto`, Repostify automatycznie dobierze domyślny kolor akcentowy platformy źródłowej.
+
+## `/help`
+
+Wyświetla aktualną wersję bota, zwięzły przegląd dostępnych komend i szybkie wskazówki na start. Komendę `/help` może uruchomić każdy członek serwera z uprawnieniem do używania komend aplikacji na danym kanale.

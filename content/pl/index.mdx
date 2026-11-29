@@ -1,0 +1,57 @@
+---
+title: Repostify
+description: Dokumentacja Repostify, bota Discord do automatycznych kanałów aktualności, błyskawicznych repostów i przekazywania wiadomości między serwerami.
+---
+
+<div className="rp-hero">
+  <div className="rp-badge">Aplikacja Discord</div>
+  <h1 className="rp-hero-title">Repostify <span>Dokumentacja</span></h1>
+  <p className="rp-hero-desc">
+    Przesyłaj wpisy z Telegrama, YouTube, VK, Twitcha, X, RSS oraz innych serwerów Discord prosto na swoje kanały bez utrzymywania kilku oddzielnych botów i chaotycznych podglądów linków.
+  </p>
+  <div className="rp-actions">
+    <a className="rp-btn-primary" href="./setup/">Szybki start</a>
+    <a className="rp-btn-secondary" href="./commands/">Przewodnik po komendach</a>
+  </div>
+</div>
+
+## Jak działa Repostify
+
+Większość serwerów kończy z trzema lub czterema osobnymi botami tylko po to, aby obserwować kanał na YouTube, przekazywać newsy z Telegrama, ogłaszać streamy na Twitchu i kopiować wpisy z innego serwera Discord. Repostify obsługuje wszystkie te źródła w jednym miejscu i pozwala skonfigurować wszystko bezpośrednio na Discordzie przez `/menu`.
+
+Po podłączeniu źródła Repostify sprawdza je w stałych odstępach czasu, odfiltrowuje reklamy, reposty lub niechciane wpisy według Twoich reguł i publikuje nowe materiały na wybranym kanale. Możesz pozostać przy domyślnej karcie embed z kolorowym paskiem akcentowym, przełączyć się na czysty układ bez ramki z mediami i wyłączonymi podglądami linków albo skorzystać z własnych profili webhooków na serwerach VIP.
+
+Oprócz automatycznych subskrypcji Repostify działa także na żądanie. Użyj `/repost`, gdy chcesz estetycznie wrzucić pojedynczy link na kanał, lub zainstaluj aplikację na swoim koncie Discord, aby kliknąć prawym przyciskiem myszy dowolną wiadomość na dowolnym serwerze i wysłać ją bezpośrednio do własnej społeczności.
+
+<MediaSlot
+  name="menu-panel"
+  alt="Interaktywny panel sterowania /menu bota Repostify na Discordzie"
+  caption="Wszystkie ustawienia serwera, subskrypcje i filtry konfigurujesz bezpośrednio na Discordzie w /menu."
+/>
+
+## Stworzony z myślą o spokoju i prywatności
+
+Repostify domyślnie działa bez uprzywilejowanych intencji Discord Gateway. Nie czyta ogólnych rozmów na serwerze, nie zbiera list członków i nie zapisuje archiwów dawnych konwersacji. Komendy ukośnikowe są ograniczone wyłącznie do serwerów, na których bot został zainstalowany, więc osobista instalacja aplikacji do przekazywania między serwerami nigdy nie zaśmieci listy komend na obcych serwerach.
+
+Interfejs jest w pełni przetłumaczony na 11 języków, w tym angielski (US i UK), rosyjski, ukraiński, hiszpański, portugalski (Brazylia), niemiecki, francuski, turecki, polski oraz japoński. Każdy serwer może ustawić własny domyślny język w `/menu`.
+
+## Co dalej
+
+<div className="rp-grid">
+  <a className="rp-card" href="./setup/">
+    <div className="rp-card-title"><span className="rp-card-dot" />Szybki start</div>
+    <p className="rp-card-text">Zaproś bota, sprawdź uprawnienia kanału, podłącz pierwsze źródło i wyślij wpis testowy.</p>
+  </a>
+  <a className="rp-card" href="./commands/">
+    <div className="rp-card-title"><span className="rp-card-dot" />Komendy</div>
+    <p className="rp-card-text">Pełne omówienie /menu, wszystkich opcji /repost z przykładami oraz komendy /help.</p>
+  </a>
+  <a className="rp-card" href="./forwarding/">
+    <div className="rp-card-title"><span className="rp-card-dot" />Przekazywanie między serwerami</div>
+    <p className="rp-card-text">Klikaj prawym przyciskiem wiadomości na dowolnym serwerze, wybieraj serwer docelowy i synchronizuj edycje.</p>
+  </a>
+  <a className="rp-card" href="./customization/">
+    <div className="rp-card-title"><span className="rp-card-dot" />Wygląd i filtry</div>
+    <p className="rp-card-text">Wybieraj układ karty lub bez ramki, ustawiaj własne kolory HEX oraz blokuj reklamy i spam słowami kluczowymi.</p>
+  </a>
+</div>

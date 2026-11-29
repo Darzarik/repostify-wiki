@@ -1,0 +1,43 @@
+---
+title: Plataformas
+description: Visão completa das 14 plataformas compatíveis com o Repostify, formatos de URL aceitos e comportamento de verificação.
+---
+
+# Plataformas compatíveis
+
+O Repostify identifica a plataforma de origem automaticamente quando você cola um link ou nome de usuário. Você não precisa instalar integrações separadas nem fornecer chaves de API privadas para feeds públicos.
+
+## Redes sociais e mensageiros
+
+| Plataforma | O que é entregue | Formatos de entrada aceitos |
+| --- | --- | --- |
+| **Telegram** | Publicações de canais, legendas, imagens, galerias e prévias de vídeo | Link de canal público, `@handle` ou link direto da publicação |
+| **VK** | Publicações no mural de comunidades, texto, fotos e anexos de mídia | Link de comunidade, link de perfil ou link direto da publicação no mural |
+| **X (Twitter)** | Publicações originais, sequências, imagens e reposts opcionais | Link de perfil ou link direto da publicação |
+| **Bluesky** | Publicações públicas, imagens e links anexados | Link de perfil ou link direto da publicação |
+| **Reddit** | Novas postagens de subreddits, imagens e links de discussão | Link de subreddit, `r/subreddit` ou link direto da publicação |
+| **Instagram** | Publicações de perfis públicos, carrosséis de fotos e Reels | Link de perfil público, link da publicação ou link do Reel |
+| **TikTok** | Novos vídeos públicos e descrições | Link de perfil ou link direto do vídeo |
+
+## Vídeo, streaming e criadores
+
+| Plataforma | O que é entregue | Formatos de entrada aceitos |
+| --- | --- | --- |
+| **YouTube** | Novos vídeos e Shorts com miniaturas | Link `@handle` do canal, link com ID do canal, link de vídeo ou link de Shorts |
+| **Twitch** | Alertas de início de live e novos VODs publicados | Link do canal |
+| **Kick** | Alertas de início de live e novos VODs publicados | Link do canal |
+| **Boosty** | Publicações públicas de criadores e prévias | Link da página do criador |
+
+## Desenvolvimento, Discord e feeds abertos
+
+| Plataforma | O que é entregue | Formatos de entrada aceitos |
+| --- | --- | --- |
+| **GitHub Releases** | Novos lançamentos com tag e resumos de alterações | Link de repositório público |
+| **Discord** | Mensagens, embeds, anexos e atualizações de edição de canais autorizados | ID do canal ou link direto de mensagem do Discord |
+| **RSS / Atom** | Artigos, podcasts, changelogs e textos de blog de qualquer feed padrão | Qualquer URL pública de feed RSS ou Atom |
+
+## Verificação, deduplicação e limites
+
+O Repostify consulta os feeds ativos em um cronograma equilibrado para que as novidades cheguem rápido sem disparar limites de taxa de terceiros. Cada assinatura guarda os identificadores das publicações já vistas para garantir que o mesmo item nunca seja enviado duas vezes, mesmo após reinicializações ou atualizações do feed.
+
+Para manter os canais organizados e evitar enchentes depois de uma sequência repentina de postagens na fonte, o Repostify limita quantos itens são enviados em um único ciclo e aplica um breve intervalo entre envios no mesmo canal. Canais privados ou pagos que exigem login não podem ser consultados automaticamente.

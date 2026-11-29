@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" role="img" aria-label="Comparison between Card mode and No-Frame mode">
+  <rect width="920" height="380" rx="14" fill="#313338"/>
+
+  <text x="32" y="42" fill="#828DF8" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="700">CARD MODE (card)</text>
+  <rect x="32" y="58" width="414" height="252" rx="8" fill="#2B2D31"/>
+  <rect x="32" y="58" width="5" height="252" rx="2" fill="#5865F2"/>
+  <text x="54" y="86" fill="#B5BAC1" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600">Creator Channel</text>
+  <text x="54" y="112" fill="#FFFFFF" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="700">New Video Upload</text>
+  <text x="54" y="136" fill="#DBDEE1" font-family="Segoe UI, Inter, sans-serif" font-size="13">Full breakdown of the latest update and benchmarks.</text>
+  <rect x="54" y="154" width="370" height="114" rx="8" fill="#1E2336"/>
+  <rect x="74" y="182" width="160" height="12" rx="6" fill="#5865F2"/>
+  <rect x="74" y="206" width="230" height="10" rx="5" fill="#4E5058"/>
+  <text x="54" y="294" fill="#949BA4" font-family="Segoe UI, Inter, sans-serif" font-size="11">YouTube  •  Today at 18:00</text>
+  <rect x="32" y="322" width="128" height="32" rx="6" fill="#4E5058"/>
+  <text x="52" y="343" fill="#FFFFFF" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600">Open Original</text>
+
+  <text x="474" y="42" fill="#828DF8" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="700">NO-FRAME MODE (noframe)</text>
+  <text x="474" y="84" fill="#FFFFFF" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="700">New Video Upload</text>
+  <text x="474" y="108" fill="#DBDEE1" font-family="Segoe UI, Inter, sans-serif" font-size="13">Full breakdown of the latest update and benchmarks.</text>
+  <text x="474" y="132" fill="#828DF8" font-family="Segoe UI, Inter, sans-serif" font-size="12">Source link without duplicate Discord preview card</text>
+  <rect x="474" y="154" width="414" height="156" rx="10" fill="#1E2336"/>
+  <rect x="498" y="190" width="180" height="12" rx="6" fill="#5865F2"/>
+  <rect x="498" y="216" width="260" height="10" rx="5" fill="#4E5058"/>
+  <text x="474" y="343" fill="#949BA4" font-family="Segoe UI, Inter, sans-serif" font-size="12">Clean media layout with suppressed link previews.</text>
+</svg>

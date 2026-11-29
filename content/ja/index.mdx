@@ -1,0 +1,57 @@
+---
+title: Repostify
+description: 自動フィード配信、即時リポスト、サーバー間メッセージ転送に対応したDiscordボット「Repostify」の公式ドキュメント。
+---
+
+<div className="rp-hero">
+  <div className="rp-badge">Discordアプリケーション</div>
+  <h1 className="rp-hero-title">Repostify <span>ドキュメント</span></h1>
+  <p className="rp-hero-desc">
+    Telegram、YouTube、VK、Twitch、X、RSS、そして他のDiscordサーバーからの最新情報を、複数のボットを使い分けたり雑然としたリンク埋め込みに悩まされたりすることなく、直接チャンネルへ届けます。
+  </p>
+  <div className="rp-actions">
+    <a className="rp-btn-primary" href="./setup/">クイックスタート</a>
+    <a className="rp-btn-secondary" href="./commands/">コマンドガイド</a>
+  </div>
+</div>
+
+## Repostifyの仕組み
+
+多くのサーバーでは、YouTubeチャンネルの更新通知、Telegramニュースのミラー配信、Twitchの配信開始アラート、別サーバーからの情報共有を行うためだけに3〜4種類のボットを併用しています。Repostifyはこれらすべてのフィードを1か所にまとめ、Discord内の `/menu` からすべての設定を完結できます。
+
+配信ソースを接続すると、Repostifyが一定間隔で更新を確認し、設定したルールに従って広告やリポスト、話題外の投稿を除外したうえで、指定チャンネルへ新着投稿を配信します。見やすいアクセントバー付きの標準埋め込みカードのまま使うことも、メディア表示とリンクプレビュー抑制を組み合わせたすっきりしたフレームなし形式に切り替えることもでき、VIPサーバーではカスタムWebhookプロフィールも利用できます。
+
+自動フィードだけでなく、手動での即時投稿にも対応しています。リンクを1件だけ整った形式でチャンネルへ投稿したいときは `/repost` を使い、個人のDiscordアカウントにアプリをインストールしておけば、どのサーバーのメッセージでも右クリックして自分のコミュニティへ直接転送できます。
+
+<MediaSlot
+  name="menu-panel"
+  alt="Discord内のRepostifyインタラクティブ /menu コントロールパネル"
+  caption="サーバー設定、購読フィード、フィルターはすべてDiscord内の /menu から直接管理できます。"
+/>
+
+## 低ノイズかつプライバシー重視の設計
+
+Repostifyは初期状態でDiscordの特権Gatewayインテントを使わずに動作します。サーバー内の一般チャットを読み取ったり、メンバー一覧を記録したり、過去の会話コピーを保存したりすることはありません。スラッシュコマンドはボットが導入されているサーバーのみに限定されるため、サーバー間転送用に個人アプリをインストールしても他サーバーのコマンドメニューを散らかすことはありません。
+
+インターフェースは英語（米国・英国）、ロシア語、ウクライナ語、スペイン語、ポルトガル語（ブラジル）、ドイツ語、フランス語、トルコ語、ポーランド語、日本語の11言語に完全対応しています。各サーバーは `/menu` から独自のデフォルト言語を選択できます。
+
+## 次のステップ
+
+<div className="rp-grid">
+  <a className="rp-card" href="./setup/">
+    <div className="rp-card-title"><span className="rp-card-dot" />クイックスタート</div>
+    <p className="rp-card-text">ボットを招待し、チャンネル権限を確認して最初のフィードを接続し、テスト投稿を実行します。</p>
+  </a>
+  <a className="rp-card" href="./commands/">
+    <div className="rp-card-title"><span className="rp-card-dot" />コマンド</div>
+    <p className="rp-card-text">/menu の使い方、実例付きの /repost オプション一覧、/help の詳細ガイドです。</p>
+  </a>
+  <a className="rp-card" href="./forwarding/">
+    <div className="rp-card-title"><span className="rp-card-dot" />サーバー間転送</div>
+    <p className="rp-card-text">どのサーバーのメッセージも右クリックで転送し、複数の送信先サーバー管理や編集同期を行います。</p>
+  </a>
+  <a className="rp-card" href="./customization/">
+    <div className="rp-card-title"><span className="rp-card-dot" />表示設定とフィルター</div>
+    <p className="rp-card-text">カード形式とフレームなし形式の切り替え、HEXカラー設定、広告やスパム語句の除外を設定します。</p>
+  </a>
+</div>

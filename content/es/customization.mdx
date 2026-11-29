@@ -1,0 +1,48 @@
+---
+title: Estilo y filtros
+description: Personaliza diseños en tarjeta y sin marco, colores de marca, webhooks VIP, detección antipublicidad y filtros por palabras clave.
+---
+
+# Estilo y filtros
+
+Cada comunidad tiene su propio estilo. Un servidor de noticias suele preferir tarjetas embed estructuradas con marca de tiempo y botón a la fuente, mientras que un canal de arte o multimedia se ve mucho más limpio sin recuadros alrededor de las imágenes. Repostify te permite fijar valores predeterminados para todo el servidor y ajustarlos por suscripción o en cada uso de `/repost`.
+
+## Modos de visualización
+
+Repostify ofrece dos estilos de entrega estándar disponibles en todos los servidores, además de dos estilos con webhook para servidores con acceso VIP.
+
+En **Modo tarjeta** (`card`), cada publicación llega como un embed estructurado de Discord con una barra lateral de color, encabezado de autor, título y cuerpo con formato, imágenes o galerías adjuntas, marca de tiempo original y un botón opcional que lleva a la fuente.
+
+En **Modo sin marco** (`noframe`), Repostify publica texto limpio y archivos multimedia directamente en el chat sin recuadro embed. Los enlaces se envuelven para que Discord no genere tarjetas de vista previa duplicadas debajo de tu publicación.
+
+<MediaSlot
+  name="card-vs-noframe"
+  alt="Comparación lado a lado entre el modo tarjeta y el modo sin marco"
+  caption="Compara el modo tarjeta con barra lateral y botón de fuente frente a la salida limpia sin marco."
+/>
+
+Los servidores con acceso VIP también pueden activar **Tarjeta con webhook** (`webhook_card`) y **Sin marco con webhook** (`webhook_noframe`). En los modos con webhook, Repostify crea un webhook administrado en el canal de destino y publica usando el nombre y el avatar del canal de origen para que cada feed se integre de forma natural con su creador.
+
+## Colores y elementos visibles
+
+En los diseños con tarjeta puedes indicar cualquier color HEX personalizado de 6 dígitos (como `#5865F2` para combinar con el azul de Repostify) o dejar `auto` para que cada plataforma use su propio color reconocible. También puedes activar o desactivar de manera independiente la línea de autor, la marca de tiempo de publicación y el botón al enlace original en cualquier suscripción.
+
+## Filtros de contenido
+
+Los canales públicos suelen mezclar actualizaciones útiles con publicaciones patrocinadas, retuits o mensajes que no vienen al caso. Dentro del panel de cualquier suscripción en `/menu`, abre los controles de filtros para decidir qué pasa y qué se descarta.
+
+<MediaSlot
+  name="filters-panel"
+  alt="Controles de filtro de suscripción para antipublicidad, reposts, solo multimedia y palabras clave"
+  caption="Combina filtros antipublicidad, de reposts, de solo multimedia y de palabras clave en cada suscripción."
+/>
+
+- **Filtro antipublicidad** detecta marcas habituales de contenido patrocinado, etiquetas promocionales y patrones de enlaces de afiliados para omitir automáticamente esas publicaciones.
+- **Omitir reposts** ignora retuits, reenvíos y publicaciones compartidas para que solo lleguen a tu canal los contenidos originales de la fuente.
+- **Solo multimedia** descarta publicaciones de solo texto y reenvía únicamente aquellas que incluyen imágenes, videos o adjuntos enriquecidos.
+- **Lista blanca de palabras clave** exige que una publicación contenga al menos una de las palabras definidas antes de enviarla. Resulta muy útil cuando solo quieres notas de parches o lanzamientos de un feed muy activo.
+- **Lista negra de palabras clave** omite cualquier publicación que contenga palabras o frases que prefieras silenciar.
+
+## Menciones seguras de roles
+
+Puedes asignar la mención de un rol a cualquier suscripción o comando `/repost` para que los miembros interesados reciban aviso de cada novedad. Para evitar spam accidental en todo el servidor, Repostify bloquea las menciones a `@everyone` y respeta los permisos de roles de forma estricta.

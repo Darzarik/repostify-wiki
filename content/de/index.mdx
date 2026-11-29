@@ -1,0 +1,57 @@
+---
+title: Repostify
+description: Dokumentation für Repostify, einen Discord-Bot für automatisierte Feeds, sofortige Reposts und serverübergreifende Nachrichtenweiterleitung.
+---
+
+<div className="rp-hero">
+  <div className="rp-badge">Discord-Anwendung</div>
+  <h1 className="rp-hero-title">Repostify <span>Doku</span></h1>
+  <p className="rp-hero-desc">
+    Bringe Updates von Telegram, YouTube, VK, Twitch, X, RSS und anderen Discord-Servern direkt in deine Kanäle, ganz ohne mehrere Bots oder unübersichtliche Link-Vorschauen.
+  </p>
+  <div className="rp-actions">
+    <a className="rp-btn-primary" href="./setup/">Schnellstart</a>
+    <a className="rp-btn-secondary" href="./commands/">Befehlsübersicht</a>
+  </div>
+</div>
+
+## Wie Repostify funktioniert
+
+Auf den meisten Servern laufen drei oder vier verschiedene Bots, nur um einem YouTube-Kanal zu folgen, Telegram-News zu spiegeln, Twitch-Streams anzukündigen und Updates von einem anderen Discord-Server zu übernehmen. Repostify bündelt all diese Feeds an einem Ort und lässt dich alles direkt in Discord über `/menu` einrichten.
+
+Sobald du eine Quelle verbindest, prüft Repostify sie in regelmäßigen Abständen, filtert Werbung, Reposts oder unerwünschte Beiträge nach deinen Regeln heraus und veröffentlicht neue Updates im ausgewählten Kanal. Du kannst das klassische Embed-Kartenlayout mit farbigem Seitenstreifen nutzen, auf ein aufgeräumtes rahmenloses Layout mit Medien und unterdrückten Link-Vorschauen wechseln oder auf VIP-Servern eigene Webhook-Profile einsetzen.
+
+Neben automatisierten Feeds funktioniert Repostify auch auf Abruf. Nutze `/repost`, wenn du einen einzelnen Link sauber formatiert in einen Kanal posten möchtest, oder installiere die Anwendung auf deinem Discord-Konto, um per Rechtsklick jede beliebige Nachricht auf jedem Server direkt an deine eigene Community weiterzuleiten.
+
+<MediaSlot
+  name="menu-panel"
+  alt="Interaktives Repostify-Kontrollpanel über /menu in Discord"
+  caption="Alle Server-Einstellungen, Abonnements und Filter werden direkt in Discord über /menu verwaltet."
+/>
+
+## Entwickelt für wenig Rauschen und starken Datenschutz
+
+Repostify läuft standardmäßig ohne privilegierte Discord-Gateway-Intents. Der Bot liest keine allgemeinen Server-Chats mit, protokolliert keine Mitgliederlisten und speichert keine Kopien alter Unterhaltungen. Slash-Befehle bleiben auf Server beschränkt, auf denen der Bot tatsächlich installiert ist. Wenn du die persönliche App für die serverübergreifende Weiterleitung installierst, bleiben die Befehlsmenüs auf anderen Servern komplett sauber.
+
+Die Oberfläche ist vollständig in 11 Sprachen übersetzt, darunter Englisch (US und UK), Russisch, Ukrainisch, Spanisch, Portugiesisch (Brasilien), Deutsch, Französisch, Türkisch, Polnisch und Japanisch. Jeder Server kann über `/menu` seine eigene Standardsprache wählen.
+
+## Wie es weitergeht
+
+<div className="rp-grid">
+  <a className="rp-card" href="./setup/">
+    <div className="rp-card-title"><span className="rp-card-dot" />Schnellstart</div>
+    <p className="rp-card-text">Bot einladen, Kanalberechtigungen prüfen, ersten Feed verbinden und einen Testbeitrag senden.</p>
+  </a>
+  <a className="rp-card" href="./commands/">
+    <div className="rp-card-title"><span className="rp-card-dot" />Befehle</div>
+    <p className="rp-card-text">Vollständige Übersicht zu /menu, allen Optionen von /repost mit Beispielen sowie /help.</p>
+  </a>
+  <a className="rp-card" href="./forwarding/">
+    <div className="rp-card-title"><span className="rp-card-dot" />Serverübergreifende Weiterleitung</div>
+    <p className="rp-card-text">Nachrichten per Rechtsklick von jedem Server weiterleiten, mehrere Zielserver verwalten und Bearbeitungen synchronisieren.</p>
+  </a>
+  <a className="rp-card" href="./customization/">
+    <div className="rp-card-title"><span className="rp-card-dot" />Design und Filter</div>
+    <p className="rp-card-text">Zwischen Karten- und rahmenlosem Layout wählen, eigene HEX-Farben festlegen und Werbung oder Spam-Wörter blockieren.</p>
+  </a>
+</div>

@@ -1,0 +1,36 @@
+---
+title: Reenvío entre servidores
+description: Reenvía mensajes desde cualquier servidor de Discord a tu propio servidor usando el menú contextual de clic derecho y el selector multiservidor.
+---
+
+# Reenvío entre servidores
+
+A veces las mejores novedades están en otro servidor de Discord donde no puedes añadir bots. Repostify resuelve esto con una integración personal (User Install) que te permite hacer clic derecho en cualquier mensaje de cualquier servidor, o incluso en mensajes directos, y reenviarlo directo a tu propio servidor.
+
+## Cómo funciona la configuración
+
+Primero indica a Repostify en qué canal de tu servidor deben llegar los mensajes reenviados. Abre `/menu` en tu servidor, entra en la sección **Reenvío de Discord** y selecciona el canal de destino. Repite este paso en cada servidor que administres si quieres poder elegir entre varios destinos.
+
+Después instala la aplicación Repostify en tu cuenta personal de Discord (User Install). Una vez instalada, la acción del menú contextual estará disponible en todo Discord sin necesidad de que el bot esté presente en el servidor de origen.
+
+## Cómo reenviar un mensaje
+
+Abre cualquier servidor o mensaje directo, haz clic derecho sobre el mensaje que quieras guardar o compartir, coloca el cursor sobre **Apps** y haz clic en **Repostify Repost**.
+
+Lo que ocurre después depende de cuántos servidores de destino tengas configurados. Si Repostify encuentra solo un servidor donde tienes un canal de reenvío configurado y permiso para publicar, el mensaje se envía al instante con una breve confirmación privada. Si tienes dos o más servidores configurados, Repostify abre un menú desplegable privado visible solo para ti para que elijas el servidor exacto antes de enviar.
+
+<MediaSlot
+  name="cross-server-picker"
+  alt="Menú contextual Apps y selector privado de varios servidores de destino"
+  caption="Cuando hay varios servidores de destino configurados, Repostify muestra un selector privado antes de reenviar."
+/>
+
+## Seguridad de permisos y sincronización de ediciones
+
+Repostify verifica tu pertenencia y tus permisos en el canal del servidor de destino antes de entregar cualquier mensaje reenviado. Solo puedes reenviar hacia servidores donde eres un miembro autorizado con acceso al canal de destino, y quitar el bot de un servidor lo elimina automáticamente de tu lista de destinos.
+
+Cuando un mensaje se reenvía desde un canal que Repostify supervisa activamente, las ediciones posteriores en el mensaje original también pueden mantenerse sincronizadas en la copia reenviada para que los anuncios sigan siempre al día.
+
+<div className="rp-note">
+  Como los comandos slash se limitan a instalaciones en servidores, instalar Repostify en tu cuenta para reenviar con clic derecho no llenará de comandos `/menu` ni `/repost` los servidores donde el bot no está instalado.
+</div>
